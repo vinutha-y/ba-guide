@@ -1,0 +1,46 @@
+{
+ "videos": [
+  {
+   "id": "tDSYU5M5uE0",
+   "title": "ECBA Has 2 Guidebooks? (Short)",
+   "series": "Shorts",
+   "modules": ["M03"],
+   "usefulness": 2,
+   "summary": "[unverified — description only] Title alone suggests awareness that The Business Analysis Standard and the BABOK Guide are both now in scope — consistent with the current blueprint, but not transcript-checked."
+  }
+ ],
+ "interview_qa": [
+  {
+   "q": "What's the difference between a business analyst and a product owner?",
+   "a": "A BA focuses on eliciting, documenting and validating requirements across the whole initiative; a Product Owner owns the backlog and makes the business-value prioritisation calls. In smaller teams one person sometimes does both — know which hat you're wearing in an interview answer.",
+   "module": "M01"
+  },
+  {
+   "q": "What's the difference between a stakeholder and a sponsor?",
+   "a": "A stakeholder is anyone affected by or interested in the project's outcome; a sponsor is the specific stakeholder who funds the project and has final authority to approve scope and budget decisions.",
+   "module": "M15"
+  },
+  {
+   "q": "What is scope creep and how do you prevent it?",
+   "a": "Scope creep is uncontrolled growth in a project's requirements after the baseline was agreed. Prevent it with a clear sign-off process, a change-control step for any new ask, and a traceability matrix that makes the impact of 'just one more thing' visible before it's accepted.",
+   "module": "M08"
+  }
+ ],
+ "career": [
+  {
+   "title": "The 2026 job market, honestly",
+   "body": "Karaleise's realistic framing of a tougher 2026 BA job market pairs well with Techcanvass's portfolio-building advice — together they argue that depth of portfolio and a clear technical-BA story matter more than volume of applications right now.",
+   "ids": ["aTSorNXcnU8", "lYvDxApUGoo"]
+  },
+  {
+   "title": "Reading a job posting like a hiring manager",
+   "body": "Before you send another application, learn to decode what a listing is actually screening for — this changes which of your project artifacts you lead with in your resume and cover note.",
+   "ids": ["pwPf5ZF7WCM"]
+  },
+  {
+   "title": "Your AI/DS background is a card to play, not a thing to explain away",
+   "body": "Frame it explicitly: a BA who can read a dataset or sanity-check a developer's technical claim is rare, and it's exactly what 'Data & Business Analyst' postings are looking for.",
+   "ids": ["5WbHy_nctbM", "L21_Rv-5tSo"]
+  }
+ ]
+}

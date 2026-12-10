@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vinutha's BA Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mocha:#5B4632; --champagne:#F4D9A0; --amber:#C8792C;
+  --deep:#241709; --ink:#EBD9B8; --mute:#C3A77E;
+  --disp:'Cormorant Garamond',Garamond,serif;
+  --ui:'Jost',ui-sans-serif,system-ui,sans-serif;
+}
+*{box-sizing:border-box;min-width:0}
+html{background:#241709}
+body{margin:0;background:#241709;color:var(--ink);font:400 16px/1.6 var(--ui);
+  -webkit-font-smoothing:antialiased;overflow-x:clip}
+canvas{display:block}
+
+#stage{position:fixed;inset:0;z-index:0}
+#stage.off{background:
+  radial-gradient(58% 52% at 68% 38%, #E8C48A 0%, #C8792C 16%, #7A512C 42%, transparent 72%),
+  radial-gradient(90% 90% at 50% 60%, #5B4632 0%, #2E1E10 60%, #241709 100%)}
+#grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+#vig{position:fixed;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(90deg, rgba(20,12,6,.93) 0%, rgba(20,12,6,.7) 28%, transparent 56%),
+             radial-gradient(118% 80% at 66% 42%, transparent 34%, rgba(22,13,6,.6) 82%)}
+
+#hero{position:relative;z-index:2;height:100vh}
+/* only the hero furniture fades; the gold field stays as the page ground */
+.fx,.lanes{transition:opacity .35s linear}
+/* content rises out of the light — no edge, no slab */
+#page{position:relative;z-index:5;min-height:160vh;
+  padding:34vh max(4vw,20px) 160px;
+  background:linear-gradient(180deg,
+    rgba(28,18,9,0) 0,
+    rgba(28,18,9,.35) 14vh,
+    rgba(25,16,8,.72) 26vh,
+    rgba(23,15,7,.88) 40vh,
+    rgba(23,15,7,.93) 100%)}
+#page h3{font-family:var(--disp);font-weight:300;font-size:clamp(32px,4vw,56px);
+  color:var(--champagne);margin:0 0 18px;letter-spacing:.015em}
+#page p{max-width:56ch;font-size:14px;line-height:1.9;color:var(--ink);opacity:.72;font-weight:300}
+.fx{position:fixed;z-index:3;pointer-events:none}
+
+.top{top:0;left:0;right:0;display:flex;align-items:center;gap:30px;padding:24px max(4vw,20px)}
+.mark{display:flex;align-items:center;gap:9px;font-family:var(--disp);font-size:19px;
+  letter-spacing:.06em;color:var(--champagne)}
+.mark i{width:5px;height:5px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px var(--amber)}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);
+  text-decoration:none;opacity:.75;transition:opacity .3s,color .3s}
+.nav a.on,.nav a:hover{color:var(--champagne);opacity:1}
+
+.beat{left:max(4vw,20px);top:50%;transform:translateY(-50%);width:min(500px,calc(100vw - 8vw));z-index:3}
+.eyebrow{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.eyebrow i{width:30px;height:1px;background:linear-gradient(90deg,var(--amber),transparent)}
+.eyebrow span{font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+.beat h2{font-family:var(--disp);font-weight:300;font-size:clamp(50px,7.6vw,104px);
+  line-height:.9;letter-spacing:.015em;margin:0;color:var(--champagne);
+  text-shadow:0 0 60px rgba(200,121,44,.4)}
+.beat .sub{margin:22px 0 0;max-width:34ch;font-size:13px;line-height:1.85;color:var(--ink);opacity:.74;font-weight:300}
+.beat .line{opacity:0;transform:translateY(12px);transition:opacity .7s,transform .7s}
+.beat.on .line{opacity:1;transform:none}
+.beat.on .sub{opacity:.74}
+
+.phase{margin-top:28px;display:flex;align-items:center;gap:13px}
+.phase .p{display:inline-flex;align-items:center;gap:9px;padding:9px 17px;border-radius:999px;
+  border:1px solid rgba(244,217,160,.26);font-size:9.5px;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--champagne)}
+.phase .p i{width:6px;height:6px;border-radius:50%;background:var(--amber);box-shadow:0 0 9px var(--amber)}
+.phase .note{font-size:11.5px;line-height:1.6;color:var(--mute);opacity:.8;max-width:26ch}
+
+.rail{right:max(3.4vw,18px);top:auto;bottom:120px;transform:none;
+  display:flex;flex-direction:column;gap:16px;align-items:flex-end}
+.rail .d{display:flex;align-items:center;gap:11px;opacity:.3;transition:opacity .5s}
+.rail .d span{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.rail .d i{width:15px;height:1px;background:var(--mocha);transition:all .5s}
+.rail .d.on{opacity:1}
+.rail .d.on span{color:var(--champagne)}
+.rail .d.on i{width:30px;background:var(--amber);box-shadow:0 0 9px var(--amber)}
+
+.foot{left:max(4vw,20px);right:max(4vw,20px);bottom:24px;
+  display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.stat{display:flex;gap:30px}
+.stat .n{font-family:var(--disp);font-weight:300;font-size:40px;line-height:.9;color:var(--champagne);
+  transition:color .4s}
+.stat .n.good{color:#D9E8B0}
+.stat .n s{text-decoration:none;font-size:13px;color:var(--mute);margin-left:3px}
+.stat .l{font-size:8.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);opacity:.7;margin-bottom:8px}
+.scroll{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:9px;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--mute);transition:opacity .5s}
+.scroll i{width:1px;height:34px;background:linear-gradient(var(--amber),transparent)}
+.bar{position:fixed;left:0;bottom:0;height:1px;background:var(--amber);
+  box-shadow:0 0 14px rgba(200,121,44,.75);z-index:4;width:0}
+
+/* swimlane labels, drawn in HTML and tracked to the 3D lanes */
+.lanes{position:fixed;inset:0;z-index:3;pointer-events:none}
+.lane{position:absolute;font-size:8.5px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--mute);opacity:0;transform:translate(0,-50%);white-space:nowrap;
+  transition:opacity .6s;padding-left:14px}
+.lane.on{opacity:.62}
+
+@media (max-width:980px){
+  .nav,.rail,.lanes{display:none}
+  .beat{top:auto;bottom:160px;transform:none;width:calc(100vw - 8vw)}
+  .stat{gap:18px}.stat .n{font-size:26px}
+  #vig{background:linear-gradient(0deg, rgba(20,12,6,.94) 0%, rgba(20,12,6,.5) 42%, transparent 70%)}
+}
+@media (prefers-reduced-motion:reduce){ #track{height:220vh} }
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+
+<div id="stage"></div>
+<div id="grain"></div>
+<div id="vig"></div>
+<div class="lanes" id="lanes"></div>
+
+<header class="fx top">
+  <div class="mark"><i></i>Vinutha</div>
+  <nav class="nav">
+    <a href="#" class="on">Roadmap</a><a href="#">ECBA</a><a href="#">Resources</a>
+    <a href="#">Projects</a><a href="#">Interviews</a>
+  </nav>
+</header>
+
+<nav class="fx rail" id="rail" aria-hidden="true"></nav>
+
+<section class="beat fx on" id="beat">
+  <div class="eyebrow line"><i></i><span id="eb">Core concept — one of six</span></div>
+  <h2 class="line" id="bh">Change</h2>
+  <p class="sub line" id="bp">The transformation itself. Business analysis exists to make change deliberate rather than accidental.</p>
+  <div class="phase line">
+    <span class="p"><i></i><span id="ph">As-Is</span></span>
+    <span class="note" id="pn">Work crosses four teams and queues at approval.</span>
+  </div>
+</section>
+
+<div class="fx foot">
+  <div class="stat">
+    <div><div class="l">Handoffs</div><div class="n" id="nhand">0</div></div>
+    <div><div class="l">Rework loops</div><div class="n" id="nrew">0</div></div>
+    <div><div class="l">Cycle time</div><div class="n" id="ncyc">0<s>d</s></div></div>
+  </div>
+  <div class="scroll" id="scroll">Scroll<i></i></div>
+  <div style="text-align:right">
+    <div class="l">Days until ECBA</div>
+    <div class="n"><span id="days">81</span><s>/ 1 Mar</s></div>
+  </div>
+</div>
+
+<div id="hero" aria-hidden="true"></div>
+<main id="page">
+  <h3>The roadmap</h3>
+  <p>Placeholder. The real sections — roadmap, ECBA, resources, projects, interviews, track sheet and timer — get built here. The point of this block is only to show that the hero animation fades out and stops rendering as soon as you scroll past it.</p>
+</main>
+<div class="bar" id="barfill"></div>
+
+<h1 class="sr">Vinutha's Business Analyst guide — mapping a process from As-Is to To-Be</h1>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/CopyShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/shaders/LuminosityHighPassShader.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/EffectComposer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/RenderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/ShaderPass.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/postprocessing/UnrealBloomPass.js"></script>
+<script>
+(() => {
+'use strict';
+
+const BEATS = [
+  { name:'Change',      copy:'The transformation itself. Business analysis exists to make change deliberate rather than accidental.' },
+  { name:'Need',        copy:'The problem worth solving. Most of the work is telling a stated want apart from an actual need.' },
+  { name:'Solution',    copy:'What satisfies the need. A solution is only ever a solution relative to the need it answers.' },
+  { name:'Stakeholder', copy:'Everyone with a stake in the change. Map them wrongly and every requirement after is wrong.' },
+  { name:'Value',       copy:'The worth the change delivers. If you cannot measure it, you cannot claim it.' },
+  { name:'Context',     copy:'Everything surrounding the change. The same solution succeeds here and fails there.' }
+];
+
+const $=id=>document.getElementById(id);
+const stage=$('stage'), reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const elBeat=$('beat'),elEb=$('eb'),elBH=$('bh'),elBP=$('bp'),elPh=$('ph'),elPn=$('pn'),
+      elHand=$('nhand'),elRew=$('nrew'),elCyc=$('ncyc'),elBar=$('barfill'),elScroll=$('scroll');
+
+const rail=$('rail');
+BEATS.forEach(b=>{const d=document.createElement('div');d.className='d';
+  d.innerHTML='<span>'+b.name+'</span><i></i>';rail.appendChild(d);b.el=d;});
+
+(function(){const x=new Date('2027-03-01T00:00:00');
+  $('days').textContent=Math.max(0,Math.ceil((x-new Date())/86400000));})();
+
+let raw=0,prog=0,vis=1;
+/* vis: 1 on the landing screen, 0 once the hero has scrolled away */
+function readScroll(){
+  vis=Math.max(0,Math.min(1,1-scrollY/(innerHeight*0.75)));
+  raw=Math.min(1,scrollY/Math.max(1,innerHeight));
+}
+addEventListener('scroll',readScroll,{passive:true});readScroll();
+
+let active=-1;
+function setBeat(i){
+  if(i===active)return; active=i;
+  BEATS.forEach((b,j)=>b.el.classList.toggle('on',j===i));
+  const b=BEATS[i]; elBeat.classList.remove('on');
+  setTimeout(()=>{elEb.textContent='Core concept — '+(i+1)+' of 6';
+    elBH.textContent=b.name;elBP.textContent=b.copy;elBeat.classList.add('on');},180);
+}
+setBeat(0);
+
+if(!window.THREE){stage.className='off';return;}
+let probe;try{probe=document.createElement('canvas').getContext('webgl');}catch(e){}
+if(!probe){stage.className='off';return;}
+
+const T=THREE;
+const C={deep:0x241709,mocha:0x5B4632,champ:0xF4D9A0,amber:0xC8792C};
+const renderer=new T.WebGLRenderer({antialias:true,powerPreference:'high-performance'});
+const DPR=Math.min(devicePixelRatio||1,innerWidth<760?1.5:2);
+renderer.setPixelRatio(DPR); renderer.setSize(innerWidth,innerHeight);
+stage.appendChild(renderer.domElement);
+
+/* ---- the gold field ---- */
+const bgScene=new T.Scene(), bgCam=new T.OrthographicCamera(-1,1,1,-1,0,1);
+const bgUni={uRes:{value:new T.Vector2(innerWidth,innerHeight)},uTime:{value:0},uProg:{value:0},
+  uLight:{value:new T.Vector2(0.68,0.36)},uDeep:{value:new T.Color(C.deep)},
+  uMocha:{value:new T.Color(C.mocha)},uAmber:{value:new T.Color(C.amber)},uChamp:{value:new T.Color(C.champ)}};
+bgScene.add(new T.Mesh(new T.PlaneBufferGeometry(2,2),new T.ShaderMaterial({
+  uniforms:bgUni,depthWrite:false,depthTest:false,
+  vertexShader:'varying vec2 vUv;void main(){vUv=uv;gl_Position=vec4(position.xy,0.,1.);}',
+  fragmentShader:`
+    precision highp float; varying vec2 vUv;
+    uniform vec2 uRes,uLight; uniform float uTime,uProg;
+    uniform vec3 uDeep,uMocha,uAmber,uChamp;
+    float hash(vec2 p){return fract(sin(dot(p,vec2(41.3,289.1)))*43758.5453);}
+    float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+      return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}
+    void main(){
+      vec2 uv=vUv; float asp=uRes.x/uRes.y;
+      vec2 p=vec2((uv.x-uLight.x)*asp,uv.y-uLight.y); float d=length(p);
+      vec3 col=mix(uDeep,uMocha,smoothstep(1.25,0.08,d));
+      col=mix(col,uAmber,exp(-d*3.1)*0.74);
+      col=mix(col,uChamp,exp(-d*7.4)*0.62);
+      float ang=atan(p.y,p.x);
+      float rays=noise(vec2(ang*3.3,uTime*0.035+uProg*0.6))*0.62+noise(vec2(ang*8.1+11.,uTime*0.05))*0.38;
+      rays=pow(rays,2.3);
+      float reach=smoothstep(1.5,0.08,d)*smoothstep(0.015,0.36,d);
+      col+=uChamp*rays*reach*0.30; col+=uAmber*rays*reach*0.18;
+      col=mix(col,uDeep,smoothstep(0.42,-0.05,uv.y)*0.5);
+      col+=(hash(uv*uRes)-0.5)*0.016;
+      gl_FragColor=vec4(col,1.);
+    }`
+})));
+
+/* =====================================================================
+   THE PROCESS
+   Four swimlanes. Work items enter on the left and have to cross
+   lane after lane to get finished. In As-Is they queue at approval and
+   some of them fall back for rework. The BA studies it, then re-routes
+   it: fewer handoffs, no loops, and the cycle time drops.
+   ===================================================================== */
+const scene=new T.Scene();
+scene.fog=new T.Fog(C.deep,22,52);
+const cam=new T.PerspectiveCamera(34,1,0.1,140);
+const rig=new T.Group(); scene.add(rig);
+
+scene.add(new T.AmbientLight(0x6a4f33,1.1));
+const key=new T.DirectionalLight(0xF4D9A0,1.2); key.position.set(-6,12,8); scene.add(key);
+const rim=new T.PointLight(C.amber,0,11,2); rim.position.set(0,2.4,0); rig.add(rim);
+
+const edgesOf=(g,col,op)=>new T.LineSegments(new T.EdgesGeometry(g),
+  new T.LineBasicMaterial({color:col,transparent:true,opacity:op}));
+
+/* --- swimlanes --- */
+const LANE_Z=[-3.45,-1.15,1.15,3.45];
+const LANE_NAME=['Customer','Front office','Back office','Finance'];
+const laneGeo=new T.BoxGeometry(15.4,0.06,1.95);
+const laneMeshes=LANE_Z.map((z,i)=>{
+  const m=new T.Mesh(laneGeo,new T.MeshStandardMaterial({color:0x2E2015,roughness:0.85,metalness:0.2,
+    transparent:true,opacity:0.62}));
+  m.position.set(0,-0.22,z); rig.add(m);
+  const e=edgesOf(laneGeo,C.mocha,0.42); e.position.copy(m.position); rig.add(e);
+  return m;
+});
+
+/* --- the steps. Each has an As-Is place and a To-Be place. --- */
+/* lane index, x. In As-Is the work zig-zags across all four lanes.
+   In To-Be three steps are removed and the rest collapse into two lanes. */
+const STEPS=[
+  { ax:6.4, al:0, tx:6.4, tl:1, keep:1 },
+  { ax:5, al:2, tx:4.6, tl:1, keep:1 },
+  { ax:3.7, al:1, tx:2.8, tl:1, keep:1 },
+  { ax:2.5, al:3, tx:2.8, tl:1, keep:0 },
+  { ax:1.1, al:2, tx:1, tl:2, keep:1 },   /* approval — the bottleneck */
+  { ax: -0.2, al:0, tx: -0.2, tl:2, keep:0 },
+  { ax: -1.5, al:3, tx: -0.9, tl:2, keep:1 },
+  { ax: -2.8, al:1, tx: -2.8, tl:2, keep:0 },
+  { ax: -4, al:2, tx: -3.1, tl:1, keep:1 },
+  { ax: -5.2, al:0, tx: -4.9, tl:1, keep:1 },
+  { ax: -6.5, al:3, tx: -6.5, tl:1, keep:1 }
+];
+const BOTTLENECK=4;
+let morph=0;   /* 0 = As-Is, 1 = To-Be */
+
+const stepGeo=new T.BoxGeometry(0.78,0.3,0.78);
+const nodes=STEPS.map((s,i)=>{
+  const mat=new T.MeshStandardMaterial({color:0x3A2A1A,roughness:0.5,metalness:0.35,
+    emissive:new T.Color(C.amber),emissiveIntensity:0});
+  const m=new T.Mesh(stepGeo,mat); rig.add(m);
+  const e=edgesOf(stepGeo,C.mocha,0.75); rig.add(e);
+  return {m,e,mat,glow:0,cut:0};
+});
+function stepPos(i,out){
+  const s=STEPS[i];
+  const x=s.ax+(s.tx-s.ax)*morph;
+  const z=LANE_Z[s.al]+(LANE_Z[s.tl]-LANE_Z[s.al])*morph;
+  return out.set(x,0.1,z);
+}
+
+/* --- connectors, rebuilt every frame because the nodes move --- */
+const SEG=16;
+const linkCount=STEPS.length-1;
+const lpos=new Float32Array(linkCount*SEG*2*3);
+const lcol=new Float32Array(linkCount*SEG*2*3);
+const linkGeo=new T.BufferGeometry();
+linkGeo.setAttribute('position',new T.BufferAttribute(lpos,3));
+linkGeo.setAttribute('color',new T.BufferAttribute(lcol,3));
+rig.add(new T.LineSegments(linkGeo,new T.LineBasicMaterial({
+  vertexColors:true,transparent:true,opacity:0.8,blending:T.AdditiveBlending,depthWrite:false})));
+
+/* the rework loop: a long arc back from step 7 to step 2, As-Is only */
+const RW_SEG=30;
+const rpos=new Float32Array(RW_SEG*2*3);
+const reworkGeo=new T.BufferGeometry();
+reworkGeo.setAttribute('position',new T.BufferAttribute(rpos,3));
+const reworkMat=new T.LineBasicMaterial({color:C.amber,transparent:true,opacity:0,
+  blending:T.AdditiveBlending,depthWrite:false});
+rig.add(new T.LineSegments(reworkGeo,reworkMat));
+
+const vA=new T.Vector3(),vB=new T.Vector3(),vM=new T.Vector3(),vT=new T.Vector3(),vp=new T.Vector3();
+const cLink=new T.Color(C.mocha),cLive=new T.Color(C.champ),cHotC=new T.Color(C.amber),cT=new T.Color();
+
+function bez(a,m,b,t,out){
+  const u=1-t;
+  return out.set(0,0,0).addScaledVector(a,u*u).addScaledVector(m,2*u*t).addScaledVector(b,t*t);
+}
+function rebuildLinks(dt){
+  let o=0;
+  for(let i=0;i<linkCount;i++){
+    stepPos(i,vA); stepPos(i+1,vB);
+    vM.copy(vA).lerp(vB,0.5); vM.y+=0.75+Math.abs(vB.z-vA.z)*0.22;
+    const live=nodes[i].glow>0.08||nodes[i+1].glow>0.08;
+    const dead=(1-STEPS[i+1].keep)*morph;
+    cT.copy(cLink).lerp(live?cHotC:cLive,live?0.85:0.2);
+    const op=1-dead;
+    for(let s=0;s<SEG;s++){
+      bez(vA,vM,vB,s/SEG,vT);
+      lpos[o]=vT.x;lpos[o+1]=vT.y;lpos[o+2]=vT.z;
+      lcol[o]=cT.r*op;lcol[o+1]=cT.g*op;lcol[o+2]=cT.b*op; o+=3;
+      bez(vA,vM,vB,(s+1)/SEG,vT);
+      lpos[o]=vT.x;lpos[o+1]=vT.y;lpos[o+2]=vT.z;
+      lcol[o]=cT.r*op;lcol[o+1]=cT.g*op;lcol[o+2]=cT.b*op; o+=3;
+    }
+  }
+  linkGeo.attributes.position.needsUpdate=true;
+  linkGeo.attributes.color.needsUpdate=true;
+
+  stepPos(7,vA); stepPos(2,vB);
+  vM.copy(vA).lerp(vB,0.5); vM.y+=3.4;
+  let p=0;
+  for(let s=0;s<RW_SEG;s++){
+    bez(vA,vM,vB,s/RW_SEG,vT); rpos[p]=vT.x;rpos[p+1]=vT.y;rpos[p+2]=vT.z;p+=3;
+    bez(vA,vM,vB,(s+1)/RW_SEG,vT); rpos[p]=vT.x;rpos[p+1]=vT.y;rpos[p+2]=vT.z;p+=3;
+  }
+  reworkGeo.attributes.position.needsUpdate=true;
+  reworkMat.opacity=Math.max(0,(1-morph)*(0.18+reworkFlash));
+  reworkFlash=Math.max(0,reworkFlash-dt*1.6);
+}
+let reworkFlash=0;
+
+/* --- work items --- */
+const N=reduce?120:520;
+const ppos=new Float32Array(N*3),pcol=new Float32Array(N*3),psz=new Float32Array(N);
+const P=[]; for(let i=0;i<N;i++){P.push({on:false});ppos[i*3+1]=-99;}
+const pgeo=new T.BufferGeometry();
+pgeo.setAttribute('position',new T.BufferAttribute(ppos,3));
+pgeo.setAttribute('color',new T.BufferAttribute(pcol,3));
+pgeo.setAttribute('size',new T.BufferAttribute(psz,1));
+const pts=new T.Points(pgeo,new T.ShaderMaterial({
+  transparent:true,depthWrite:false,blending:T.AdditiveBlending,vertexColors:true,
+  uniforms:{px:{value:DPR}},
+  vertexShader:'attribute float size;varying vec3 vC;uniform float px;void main(){vC=color;vec4 mv=modelViewMatrix*vec4(position,1.);gl_PointSize=size*px*(165./-mv.z);gl_Position=projectionMatrix*mv;}',
+  fragmentShader:'varying vec3 vC;void main(){vec2 d=gl_PointCoord-.5;float r=length(d);float a=smoothstep(.5,0.,r);a*=a;gl_FragColor=vec4(vC*a*1.8,a);}'
+}));
+pts.frustumCulled=false; rig.add(pts);
+
+const cItem=new T.Color(C.champ),cBad=new T.Color(C.amber);
+function nextKept(i){ let j=i+1; while(j<STEPS.length&&morph>0.5&&!STEPS[j].keep) j++; return j; }
+function spawnItem(){
+  for(let i=0;i<N;i++) if(!P[i].on){
+    P[i].on=true; P[i].node=0; P[i].t=0; P[i].wait=0; P[i].bad=false;
+    P[i].size=1.5+Math.random()*0.7; P[i].off=(Math.random()-0.5)*0.42;
+    return P[i];
+  }
+}
+let handoffs=0,rework=0,cycle=0,shownCycle=0;
+
+function tickItems(dt){
+  const speed = morph>0.5 ? 2.5 : 1.35;
+  for(let i=0;i<N;i++){
+    const p=P[i];
+    if(!p.on){ppos[i*3+1]=-99;psz[i]=0;continue;}
+    if(p.wait>0){
+      p.wait-=dt;
+      stepPos(p.node,vA);
+      ppos[i*3]=vA.x+p.off; ppos[i*3+1]=vA.y+0.35+Math.sin(clock*5+i)*0.06; ppos[i*3+2]=vA.z+p.off;
+      pcol[i*3]=cBad.r;pcol[i*3+1]=cBad.g;pcol[i*3+2]=cBad.b;
+      psz[i]=p.size*1.2;
+      continue;
+    }
+    const to=nextKept(p.node);
+    if(to>=STEPS.length){ p.on=false; ppos[i*3+1]=-99; psz[i]=0; continue; }
+    p.t+=dt*speed/Math.max(0.4,Math.abs(STEPS[to].ax-STEPS[p.node].ax)*0.55);
+    if(p.t>=1){
+      p.node=to; p.t=0;
+      handoffs++; elHand.textContent=String(handoffs);
+      nodes[to].glow=1;
+      /* As-Is: everything queues at approval, and some of it comes back */
+      if(morph<0.5&&to===BOTTLENECK){ p.wait=0.5+Math.random()*0.9; }
+      if(morph<0.5&&to===7&&Math.random()<0.34){
+        rework++; elRew.textContent=String(rework);
+        reworkFlash=1; p.node=2; p.bad=true;
+      }
+      continue;
+    }
+    stepPos(p.node,vA); stepPos(to,vB);
+    vM.copy(vA).lerp(vB,0.5); vM.y+=0.75+Math.abs(vB.z-vA.z)*0.22;
+    bez(vA,vM,vB,p.t,vT);
+    ppos[i*3]=vT.x+p.off*0.3; ppos[i*3+1]=vT.y; ppos[i*3+2]=vT.z+p.off*0.3;
+    const c=p.bad?cBad:cItem;
+    pcol[i*3]=c.r;pcol[i*3+1]=c.g;pcol[i*3+2]=c.b;
+    psz[i]=p.size*(0.75+0.25*Math.sin(p.t*Math.PI));
+  }
+  pgeo.attributes.position.needsUpdate=true;
+  pgeo.attributes.color.needsUpdate=true;
+  pgeo.attributes.size.needsUpdate=true;
+}
+/* --- swimlane labels tracked from 3D to screen --- */
+const lanesHost=$('lanes');
+const laneEls=LANE_NAME.map(n=>{const d=document.createElement('div');
+  d.className='lane';d.textContent=n;lanesHost.appendChild(d);return d;});
+const vProj=new T.Vector3();
+
+/* --- the cycle --- */
+let clock=0,cycleT=0,phase='',spawnT=0,beatT=5.2,shownVis=1;
+const AS=4.4, STUDY=1.8, TO=4.4, HOLD=1.1;
+function setPhase(p,note){ if(phase===p)return; phase=p; elPh.textContent=p; elPn.textContent=note; }
+function startCycle(){
+  cycleT=0; handoffs=0; rework=0; morph=0; cycle=0;
+  elHand.textContent='0'; elRew.textContent='0';
+  elCyc.classList.remove('good');
+  setPhase('As-Is','Work crosses all four lanes, queues at approval, and a third of it comes back for rework.');
+}
+
+let px=0,py=0,tx=0,ty=0;
+addEventListener('pointermove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5;},{passive:true});
+
+let composer=null;
+if(T.EffectComposer&&T.UnrealBloomPass){
+  composer=new T.EffectComposer(renderer);
+  composer.addPass(new T.RenderPass(bgScene,bgCam));
+  const mp=new T.RenderPass(scene,cam); mp.clear=false; composer.addPass(mp);
+  composer.addPass(new T.UnrealBloomPass(new T.Vector2(512,512),0.78,0.6,0.55));
+}
+
+function size(){
+  const w=innerWidth,h=innerHeight;
+  renderer.setSize(w,h); if(composer)composer.setSize(w,h);
+  bgUni.uRes.value.set(w,h);
+  cam.aspect=w/h;
+  const narrow=w<980;
+  cam.fov=narrow?52:34;
+  cam.updateProjectionMatrix();
+  rig.position.set(narrow?0:2.6,narrow?0.4:0,0);
+}
+addEventListener('resize',size,{passive:true}); size();
+
+rig.traverse(o=>{ if(o.material&&o.material.opacity!==undefined) o.userData.baseOp=o.material.opacity; });
+
+let last=performance.now();
+function loop(now){
+  requestAnimationFrame(loop);
+  const dt=Math.min(.05,(now-last)/1000); last=now;
+
+  clock+=dt;
+  prog+=(raw-prog)*Math.min(1,dt*3.2);
+
+  if(Math.abs(vis-shownVis)>0.004){
+    shownVis=vis;
+    document.querySelectorAll('.fx').forEach(e=>e.style.opacity=vis);
+    lanesHost.style.opacity=vis;
+  }
+
+  /* the light drifts gently for the whole page, and follows the scroll a little */
+  bgUni.uTime.value=clock; bgUni.uProg.value=prog;
+  bgUni.uLight.value.set(0.68-prog*0.14+px*0.02, 0.36+prog*0.1+Math.sin(prog*3.1)*0.05);
+  px+=(tx-px)*.045; py+=(ty-py)*.045;
+
+  /* past the hero: keep the field, drop the machine and the bloom pass */
+  if(vis<=0.012){
+    renderer.render(bgScene,bgCam);
+    return;
+  }
+
+  cycleT+=dt;
+
+  if(!phase) startCycle();
+  if(phase==='As-Is'&&cycleT>AS)
+    setPhase('Analysis','Three steps add nothing. The approval queue is the constraint. The loop is avoidable.');
+  if(phase==='Analysis'&&cycleT>AS+STUDY)
+    setPhase('To-Be','Two lanes instead of four, three steps gone, no loop back. The same work, finished sooner.');
+  if(phase==='To-Be'&&cycleT>AS+STUDY+TO+HOLD){ phase=''; }
+
+  /* morph between the two layouts during Analysis */
+  const want = (phase==='To-Be')?1:(phase==='Analysis'?Math.min(1,(cycleT-AS)/STUDY):0);
+  morph += (want-morph)*Math.min(1,dt*2.6);
+
+  /* steady stream of work */
+  spawnT-=dt;
+  if(spawnT<=0 && phase && phase!=='Analysis'){ spawnItem(); spawnT=(morph>0.5?0.1:0.17); }
+
+  /* nodes */
+  nodes.forEach((n,i)=>{
+    stepPos(i,vp);
+    const gone=(1-STEPS[i].keep)*morph;
+    n.m.position.copy(vp); n.e.position.copy(vp);
+    const sc=(1-gone)*(1+n.glow*0.4);
+    n.m.scale.setScalar(Math.max(0.001,sc)); n.e.scale.setScalar(Math.max(0.001,sc));
+    n.m.rotation.y=n.e.rotation.y=clock*0.25+i;
+    n.glow=Math.max(0,n.glow-dt*2.1);
+    const queue = (morph<0.5&&i===BOTTLENECK)?0.45+Math.sin(clock*4)*0.2:0;
+    n.mat.emissiveIntensity=n.glow*0.9+queue;
+    n.mat.color.setHex(queue>0?0x6A4320:0x3A2A1A);
+  });
+  laneMeshes.forEach((m,i)=>{
+    const used = morph<0.5 ? 1 : (i===1||i===2?1:0.25);
+    m.material.opacity=0.22+used*0.42;
+  });
+
+  rebuildLinks(dt);
+  tickItems(dt);
+
+  /* cycle time: high and climbing in As-Is, dropping once re-routed */
+  const target = morph>0.5 ? 4 : 19;
+  cycle += (target-cycle)*Math.min(1,dt*1.5);
+  if(Math.abs(cycle-shownCycle)>0.3){ shownCycle=cycle;
+    elCyc.innerHTML=Math.round(cycle)+'<s>d</s>';
+    elCyc.classList.toggle('good',cycle<9);
+  }
+  rim.intensity=phase==='As-Is'?1.3:0.5;
+
+  const a=clock*0.07+px*0.7, R=19;
+  cam.position.set(Math.sin(a)*R*0.5-2,9.4-py*3.2,Math.cos(a)*R);
+  cam.lookAt(rig.position.x*0.55,0,0);
+  cam.updateMatrixWorld();
+
+  /* project the lane labels to screen */
+  for(let i=0;i<laneEls.length;i++){
+    vProj.set(8.1+rig.position.x,-0.1,LANE_Z[i]);
+    vProj.project(cam);
+    const sx=(vProj.x*0.5+0.5)*innerWidth, sy=(-vProj.y*0.5+0.5)*innerHeight;
+    const el=laneEls[i];
+    /* keep them on screen whatever the orbit is doing */
+    el.style.left=Math.min(sx,innerWidth-168)+'px'; el.style.top=sy+'px';
+    const lit = morph<0.5 ? true : (i===1||i===2);
+    el.classList.toggle('on', vProj.z<1 && lit);
+  }
+
+  beatT-=dt;
+  if(beatT<=0){ setBeat((active+1)%6); beatT=5.2; }
+
+  rig.traverse(o=>{ if(o.material&&o.material.opacity!==undefined&&o.userData.baseOp!==undefined)
+    o.material.opacity=o.userData.baseOp*vis; });
+  if(composer)composer.render(); else {renderer.render(bgScene,bgCam);renderer.render(scene,cam);}
+}
+requestAnimationFrame(loop);
+})();
+</script>
+</body>
+</html>

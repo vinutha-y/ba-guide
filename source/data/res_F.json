@@ -1,0 +1,138 @@
+{
+ "papers": [
+  {
+   "title": "ECBA Exam Blueprint V1.1",
+   "authors_short": "IIBA",
+   "year": 2025,
+   "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+   "why": "The single primary document for the whole exam: nine domains, all 36 activity statements, the 20 examinable techniques, and all 29 competencies. Read it before anything else.",
+   "phase": 1
+  },
+  {
+   "title": "ECBA Reference Map",
+   "authors_short": "IIBA",
+   "year": 2025,
+   "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-reference-map.pdf",
+   "why": "Cross-links every activity statement to the exact section of The Business Analysis Standard or the BABOK Guide to read — the best 'what to actually read' document.",
+   "phase": 1
+  },
+  {
+   "title": "ECBA Handbook (October 2026 edition)",
+   "authors_short": "IIBA",
+   "year": 2026,
+   "url": "https://production.iiba.org/globalassets/certification/ecba/files/ecba-handbook.pdf",
+   "why": "The master reference: eligibility, exam-day logistics, ID rules, fees, and worked examples of how IIBA phrases situation-based questions.",
+   "phase": 1
+  },
+  {
+   "title": "ECBA Sample Exam Questions",
+   "authors_short": "IIBA",
+   "year": 2025,
+   "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-sample-questions.pdf",
+   "why": "Free official sample questions showing both situation-based and standard MCQ styles, aligned to the current blueprint — use for style calibration, not volume.",
+   "phase": 6
+  },
+  {
+   "title": "ECBA Practice Exam — Frequently Asked Questions",
+   "authors_short": "IIBA",
+   "year": 2025,
+   "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-practice-exam-frequently-asked-questions.pdf",
+   "why": "Explains the official 50-question, 75-minute practice exam format and the 2-attempt policy. Whether it's bundled with the plain ECBA purchase or only with ECBA Complete is genuinely disputed between this FAQ and the live store page — check the checkout page directly before paying.",
+   "phase": 6
+  },
+  {
+   "title": "10 Failure Traps to Watch Out For During Your IIBA Exam Preparation",
+   "authors_short": "IIBA",
+   "year": 2026,
+   "url": "https://www.iiba.org/professional-development/knowledge-centre/articles/10-failure-traps-to-watch-out-for-during-your-iiba-exam-preparation/",
+   "why": "IIBA's own (not a vendor's) list of common failure reasons — carries more weight than the vendor blogs making similar claims.",
+   "phase": 6
+  }
+ ],
+ "podcasts": [
+  {
+   "title": "Mastering Business Analysis",
+   "show": "Mastering Business Analysis",
+   "url": "https://masteringbusinessanalysis.com/",
+   "why": "The clearest standout free, BA-specific podcast found in this research — interviews with practising BAs on Agile analysis and career-path decisions, by Dave Saboe."
+  }
+ ],
+ "interview": [
+  {
+   "title": "Business Analyst Interview Questions & Answers",
+   "url": "https://www.interviewbit.com/business-analyst-interview-questions-answers/",
+   "why": "One of the question-bank sources this guide's 25 model answers were built from — good for extra reps beyond the 25."
+  },
+  {
+   "title": "Business Analyst Interview Questions With Answers",
+   "url": "https://www.guvi.in/blog/business-analyst-interview-questions-with-answers/",
+   "why": "A second independent question bank to cross-check your own answers against."
+  },
+  {
+   "title": "Top 60 Business Analyst Interview Questions and Answers for Freshers",
+   "url": "https://jobopeningshub.in/top-60-business-analyst-interview-questions-and-answers-for-freshers/",
+   "why": "Fresher-pitched specifically, which matches your current stage better than generic experienced-BA question banks."
+  },
+  {
+   "title": "How to Explain Your Project in an Interview (Fresher)",
+   "url": "https://talentsprint.com/blog/how-to-explain-project-in-interview-fresher",
+   "why": "The source for the context/problem/role/approach/tools/outcome structure used throughout M24-M25."
+  },
+  {
+   "title": "Common Business Analyst Interview Mistakes to Avoid in 2026",
+   "url": "https://mocklingo.com/blogs/common-business-analyst-interview-mistakes-to-avoid-in-2026",
+   "why": "Direct list of fresher mistakes (leading with tech stack, never stating personal contribution) — read right before your first mock interview."
+  }
+ ],
+ "roadmaps": [
+  {
+   "title": "ECBA Roadmap — Exam Blueprint and Reference Map",
+   "url": "https://www.iiba.org/knowledgehub/certification/ecba-certification/about-ecba-certification/roadmap-to-ecba-certification/study-and-prepare/exam-blueprint-and-reference-map/",
+   "why": "IIBA's own structured study-path page linking the Blueprint and Reference Map together."
+  }
+ ],
+ "communities": [
+  {
+   "title": "IIBA Bangalore Chapter",
+   "url": "https://bangalore.iiba.org/",
+   "why": "Local chapter with workshops, webinars, mentorship and the informal recurring 'Milap' meetup series — a genuinely under-used resource for a Bengaluru-based student. Worth attending an in-person event before interviews start."
+  },
+  {
+   "title": "IIBA Bangalore Chapter — Officers",
+   "url": "https://bangalore.iiba.org/page/chapter-officers",
+   "why": "Direct contacts for the local chapter if you want to ask about study groups or mentorship directly."
+  }
+ ],
+ "projects_refs": [
+  {
+   "project": "canteen",
+   "url": "https://www.bridging-the-gap.com/business-analysis-resources/",
+   "why": "Templates hub to build the BRD, use-case and process-map artifacts for a canteen ordering system case study."
+  },
+  {
+   "project": "leave management",
+   "url": "https://bba.institute/ba-templates/",
+   "why": "The 15-template pack covers the BRD/user-story/RTM needs of an HR leave-approval workflow project."
+  },
+  {
+   "project": "returns",
+   "url": "https://businessanalyst.techcanvass.com/projects-for-business-analyst/",
+   "why": "General project-idea patterns including returns/refunds optimisation case studies, with effort estimates."
+  },
+  {
+   "project": "hospital",
+   "url": "https://brollyacademy.com/business-analyst-projects/",
+   "why": "Project guidance including healthcare-domain case study patterns, useful for a hospital appointment system project."
+  },
+  {
+   "project": "loan",
+   "url": "https://www.scaler.com/blog/business-analyst-projects/",
+   "why": "Project guidance including BFSI/loan-processing case study patterns — BFSI is one of the highest-density BA-hiring sectors in Bengaluru."
+  },
+  {
+   "project": "dashboard",
+   "url": "https://rtmify.io/download",
+   "why": "Use a free RTM template to trace the BRD behind a sales/operations dashboard project back to its requirements."
+  }
+ ]
+}

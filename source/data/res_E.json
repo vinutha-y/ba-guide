@@ -1,0 +1,352 @@
+{
+ "M20": {
+  "why": "Almost every BA job now runs inside Jira (and Confluence alongside it), and the interview question bank devotes a full category to Scrum/Agile — knowing the theory isn't the same as knowing how a BA specifically uses a backlog, writes epics, and sits in ceremonies.",
+  "concepts": [
+   "Sprint planning, standup, review, retrospective",
+   "Backlog grooming/refinement",
+   "Epic vs feature vs story vs task",
+   "Definition of Done vs Definition of Ready",
+   "Story points",
+   "BA's role vs Product Owner's role on a Scrum team"
+  ],
+  "do": "Set up a free Jira or Trello board for your portfolio project: write one epic, break it into at least 5 stories with acceptance criteria, and run a mock sprint-planning pass where you estimate each story.",
+  "check": [
+   "What's the difference between Definition of Ready and Definition of Done?",
+   "How does a BA's role differ from a Product Owner's on the same Scrum team?",
+   "Why would a story need to be split before it can go into a sprint?"
+  ],
+  "resources": [
+   {
+    "title": "Jira Fundamentals Every Business Analyst Must Understand",
+    "url": "https://www.youtube.com/watch?v=8xGNPr8cRco",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "start",
+    "note": "Framed specifically for a BA's use of Jira, not a generic dev-focused tutorial — board/ticket basics.",
+    "pick": true
+   },
+   {
+    "title": "Everything You Need To Know About Writing Epics in Jira | Business Analyst Training",
+    "url": "https://www.youtube.com/watch?v=qhofF1G9Fgg",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "core",
+    "note": "Specifically about how a BA writes and breaks down epics — matches this module's backlog sub-topic directly.",
+    "pick": false
+   },
+   {
+    "title": "How Jira help in Business Analysis? | Jira software for BA",
+    "url": "https://www.youtube.com/watch?v=dOX70J-5DWc",
+    "type": "video",
+    "source": "Techcanvass",
+    "level": "start",
+    "note": "A second, independent explanation of Jira-for-BAs if Karaleise's framing doesn't land for you.",
+    "pick": false
+   }
+  ]
+ },
+ "M21": {
+  "why": "A BA doesn't write test code, but they own User Acceptance Testing — confirming the delivered solution actually does what the business needed, not just what the ticket said. A requirement that was never validated against a real UAT case is a requirement nobody can actually trust was met.",
+  "concepts": [
+   "UAT vs QA/functional testing",
+   "Writing UAT test cases from acceptance criteria",
+   "Entry/exit criteria for UAT",
+   "Defect tracking and sign-off",
+   "Linking UAT back to the RTM"
+  ],
+  "do": "Write a UAT test plan and 5 test cases for the feature you documented in M11's use case, each test case traceable back to a specific acceptance criterion from M10. Include one happy-path case and one edge case per feature.",
+  "check": [
+   "What's the difference between UAT and the testing a QA engineer does earlier in the process?",
+   "Where do UAT test cases come from — what artifact should each one trace back to?",
+   "If a requirement was missed just before UAT, what's your next step?"
+  ],
+  "resources": [
+   {
+    "title": "Role of User Acceptance Testing (UAT) for Business Analysts",
+    "url": "https://www.youtube.com/watch?v=F42OS74ORI0",
+    "type": "video",
+    "source": "channel not independently verified this research pass",
+    "level": "start",
+    "note": "[unverified — channel attribution not confirmed] Surfaced repeatedly as directly on-topic for BA-specific UAT responsibilities; worth a manual check of the channel before treating it as fully authoritative.",
+    "pick": false
+   },
+   {
+    "title": "UAT Testing Templates (plan, cases, sign-off, checklist)",
+    "url": "https://ybug.io/blog/uat-testing-templates",
+    "type": "tool",
+    "source": "YBug",
+    "level": "core",
+    "note": "Four free templates covering the full UAT lifecycle — use these to structure the 'do' exercise above.",
+    "pick": true
+   },
+   {
+    "title": "User Acceptance Test Plan Template",
+    "url": "https://tuskr.app/article/user-acceptance-test-plan-template",
+    "type": "tool",
+    "source": "Tuskr",
+    "level": "core",
+    "note": "Covers scope, roles, entry/exit criteria, defect tracking and sign-off in one free template.",
+    "pick": false
+   }
+  ]
+ },
+ "M22": {
+  "why": "The blueprint names exactly 20 of BABOK's 50 Chapter 10 techniques as in-scope — and the research found these are under-studied because people assume techniques are 'soft background reading.' They're folded into domain weightings across Need, Solution and Stakeholder, worth roughly 47% of the exam combined once you count how they show up as applied-technique-recognition questions.",
+  "concepts": [
+   "Backlog Management",
+   "Brainstorming",
+   "Business Capability Analysis",
+   "Business Rules Analysis",
+   "Collaborative Games",
+   "Data Modelling",
+   "Document Analysis",
+   "Interviews",
+   "Lessons Learned",
+   "Metrics and KPIs",
+   "Organizational Modelling",
+   "Process Analysis",
+   "Process Modelling",
+   "Risk Analysis and Management",
+   "Root Cause Analysis",
+   "Scope Modelling",
+   "Stakeholder List/Map/Personas",
+   "SWOT Analysis",
+   "User Stories",
+   "Workshops"
+  ],
+  "do": "Make a 20-row checklist, one row per examinable technique, and for each one write: a one-sentence definition, when you'd use it, and which of your portfolio project artifacts already demonstrates it (most of them will map to something you've already built in M05-M15).",
+  "check": [
+   "Name all 20 examinable techniques without looking — which ones are you least confident on?",
+   "Pick 3 techniques and explain, in a sentence each, when you'd choose one over another for the same situation.",
+   "Which technique does your portfolio project's As-Is/To-Be comparison demonstrate?"
+  ],
+  "resources": [
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "p.4 lists the exact 20 examinable techniques with their BABOK chapter numbers (10.x) — the only fully authoritative list.",
+    "pick": true
+   },
+   {
+    "title": "Business Analysis Techniques per BABOK Guide (playlist)",
+    "url": "https://www.youtube.com/playlist?list=PLLUaS2hPOTH5mwnpFrYFGQ6Chu2wfGAu7",
+    "type": "playlist",
+    "source": "Procept",
+    "level": "core",
+    "note": "[unverified — description only] Technique-by-technique walkthroughs with chapter numbering matching the blueprint PDF, a good authenticity signal. Open the playlist directly and check off each of the 20 named techniques against its video list rather than trusting any single video ID.",
+    "pick": true
+   },
+   {
+    "title": "Procept - Business Capability Analysis (BABOK 10.6)",
+    "url": "https://www.youtube.com/watch?v=VcPK3Me-Bu0",
+    "type": "video",
+    "source": "Procept",
+    "level": "core",
+    "note": "[unverified — description only]",
+    "pick": false
+   },
+   {
+    "title": "Business Rules Analysis",
+    "url": "https://www.youtube.com/watch?v=J76I1Wt3Vs8",
+    "type": "video",
+    "source": "channel not independently confirmed as Procept",
+    "level": "core",
+    "note": "[unverified — description only]",
+    "pick": false
+   },
+   {
+    "title": "Procept - Data Modeling (BABOK 10.15)",
+    "url": "https://www.youtube.com/watch?v=xFg_p_4JPdE",
+    "type": "video",
+    "source": "Procept",
+    "level": "core",
+    "note": "[unverified — description only]",
+    "pick": false
+   },
+   {
+    "title": "Procept - Process Analysis (BABOK 10.34)",
+    "url": "https://www.youtube.com/watch?v=ks7tMrmsZOY",
+    "type": "video",
+    "source": "Procept",
+    "level": "core",
+    "note": "[unverified — description only]",
+    "pick": false
+   },
+   {
+    "title": "Procept - Stakeholder Personas (BABOK 10.43.4)",
+    "url": "https://www.youtube.com/watch?v=kf-nqiyDNUs",
+    "type": "video",
+    "source": "Procept",
+    "level": "core",
+    "note": "[unverified — description only]",
+    "pick": false
+   }
+  ]
+ },
+ "M23": {
+  "why": "All 29 of BABOK's underlying competencies are examinable, grouped into six clusters — Analytical Thinking & Problem Solving, Behavioural Characteristics, Business Knowledge, Communication Skills, Interaction Skills, and Tools and Technology. These are mostly common-sense professional skills once BACCM and the domains are solid, which makes them fast to study but easy to under-rate.",
+  "concepts": [
+   "Analytical Thinking & Problem Solving (7 competencies)",
+   "Behavioural Characteristics (5)",
+   "Business Knowledge (5)",
+   "Communication Skills (4)",
+   "Interaction Skills (5)",
+   "Tools and Technology (3)"
+  ],
+  "do": "Flashcard all 29 competency names grouped by their 6 clusters, then for each cluster pick one competency and write one real example from your own coursework or project work where you demonstrated it (e.g. 'Facilitation' -> the mock elicitation session from M05).",
+  "check": [
+   "Name all 6 competency clusters and how many competencies sit in each.",
+   "Give a real personal example of 'Adaptability' or 'Personal Accountability' from your own experience.",
+   "Why does BABOK separate 'Business Acumen' from 'Industry Knowledge' as two different competencies?"
+  ],
+  "resources": [
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "pp.5-6 list all 29 underlying competencies exactly, grouped by cluster — the primary source for this module's flashcard exercise.",
+    "pick": true
+   },
+   {
+    "title": "BABOK Guide: IIBA Certification (CBAP, CCBA, ECBA) Study Strategy",
+    "url": "https://www.youtube.com/watch?v=mnDyFsMyjUE",
+    "type": "video",
+    "source": "The Business Analysis Doctor",
+    "length": "30:24",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED] Blueprint-agnostic generic study-strategy advice (time management, mind-maps per topic) — its framing leans retired-blueprint-shaped for exam structure, so don't use it for domain weightings, but the study-skills content and competency framing are still useful.",
+    "pick": false
+   }
+  ]
+ },
+ "M24": {
+  "why": "A fresher BA's single biggest hiring risk is having no evidence they can actually do the job — one deep project with a BRD, process map, user stories and an RTM outperforms five shallow ones. This module is where everything from M01-M23 gets assembled into one artifact set a real interviewer will actually read.",
+  "concepts": [
+   "Picking one project and going deep, not wide",
+   "Minimum artifact set: BRD, AS-IS/TO-BE, user stories + acceptance criteria, RTM",
+   "Adding a small dashboard to prove the 'technical BA' angle",
+   "Being honest that it's a self-built case study, not a live client project"
+  ],
+  "do": "Finish one full project end to end (the canteen ordering system, or one of the 6 alternates: employee leave management, e-commerce returns, hospital queue, loan processing, course registration, or a sales dashboard with a BRD behind it): BRD, stakeholder analysis, AS-IS/TO-BE BPMN map, 10-15 user stories with acceptance criteria, an RTM, UAT test cases, and a small Power BI/Excel dashboard.",
+  "check": [
+   "Can you explain your project's context, problem, your role, approach, tools and outcome in under two minutes?",
+   "Which artifact in your project set is the weakest, and what would make it stronger?",
+   "Why is it better to own 'this is a self-directed case study' honestly than to imply it was a live client project?"
+  ],
+  "resources": [
+   {
+    "title": "How Business Analysts Work in Real Projects | End-to-End BA Workflow",
+    "url": "https://www.youtube.com/watch?v=QuibZVR3cks",
+    "type": "video",
+    "source": "Techcanvass",
+    "level": "core",
+    "note": "Recent (2026) upload walking through a full BA workflow end to end — use as a structural reference for sequencing your own project.",
+    "pick": true
+   },
+   {
+    "title": "Part 1 - Business Analyst Interview Case Study: The BRD Framework That Gets Business Analysts Hired",
+    "url": "https://www.youtube.com/watch?v=CciXn-Gr9po",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "core",
+    "note": "The only genuine two-part worked case study found in this research — Part 1 builds a BRD framework specifically angled at 'what gets BAs hired.'",
+    "pick": true
+   },
+   {
+    "title": "Part 2 - Business Analyst Case Study on Banking Application | Credit Union Loan Application System",
+    "url": "https://www.youtube.com/watch?v=-jC5lqhf6Bs",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "core",
+    "note": "Continues Part 1's fictional banking project — watch both back to back as a template for your own end-to-end writeup.",
+    "pick": false
+   },
+   {
+    "title": "How to build a Business Analyst Project Portfolio | What employers want in the portfolio?",
+    "url": "https://www.youtube.com/watch?v=lYvDxApUGoo",
+    "type": "video",
+    "source": "Techcanvass",
+    "level": "core",
+    "note": "Most direct, title-matched portfolio-building tutorial found — watch once your artifacts are drafted, to check you're presenting them right.",
+    "pick": false
+   },
+   {
+    "title": "BA Templates (15-template pack)",
+    "url": "https://bba.institute/ba-templates/",
+    "type": "tool",
+    "source": "BBA Institute",
+    "level": "core",
+    "note": "One-stop template pack — using one consistent visual style across all your project artifacts looks more professional than a mismatched set pulled from 10 different sites.",
+    "pick": false
+   }
+  ]
+ },
+ "M25": {
+  "why": "This is where every other module gets spoken out loud under pressure. The research is blunt about the most common fresher mistakes: leading with tech stack instead of business problem, never stating personal contribution, and claiming a self-built case study was a live client project — all three are easy to avoid once you know they're coming.",
+  "concepts": [
+   "The 6-part project explanation structure: context, problem, role, approach, tools, outcome",
+   "STAR format for behavioural questions",
+   "Reading a job posting like a hiring manager",
+   "Service-company vs product-company interview style",
+   "Positioning an AI/Data Science background as a technical-BA advantage"
+  ],
+  "do": "Write out your 90-second project pitch using the context/problem/role/approach/tools/outcome structure, time yourself saying it out loud, and cut it until it actually fits in 90 seconds without rushing.",
+  "check": [
+   "What's the single biggest mistake fresher BAs make when explaining a project, per the research, and how do you avoid it in your own pitch?",
+   "How does a product-company interview differ from a service-company one, and which should you prepare differently for?",
+   "How would you frame your AI & Data Science background as an advantage rather than an unrelated detour?"
+  ],
+  "resources": [
+   {
+    "title": "Decode Business Analyst Job Postings Like a Hiring Manager",
+    "url": "https://www.youtube.com/watch?v=pwPf5ZF7WCM",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "core",
+    "note": "Teaches how to read what a listing really wants before you apply — directly useful before sending applications.",
+    "pick": true
+   },
+   {
+    "title": "Part 1: Difficult Business Analyst Interview Questions That You Weren't Prepared For!",
+    "url": "https://www.youtube.com/watch?v=aewxnxd3A-I",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "core",
+    "note": "Goes beyond generic Q&A lists into the actually-hard questions.",
+    "pick": true
+   },
+   {
+    "title": "HOW TO TACKLE BUSINESS ANALYST INTERVIEW QUESTIONS",
+    "url": "https://www.youtube.com/watch?v=aaP_tltg6eY",
+    "type": "video",
+    "source": "Techcanvass",
+    "level": "start",
+    "note": "A second, independent interview-prep framing if Karaleise's doesn't fully cover your gaps.",
+    "pick": false
+   },
+   {
+    "title": "The Business Analyst Job Market Is Broken — Here's How to Survive in 2026!",
+    "url": "https://www.youtube.com/watch?v=aTSorNXcnU8",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "core",
+    "note": "Current, realistic 2026 framing of the job market she's about to enter — useful context before applications, not just interview mechanics.",
+    "pick": false
+   },
+   {
+    "title": "How To Get Your First Business Analyst Job (NO EXPERIENCE NEEDED!)",
+    "url": "https://www.youtube.com/watch?v=L21_Rv-5tSo",
+    "type": "video",
+    "source": "The BA Tutor",
+    "level": "start",
+    "note": "Entry-level-specific framing for a fresher with no prior BA job.",
+    "pick": false
+   }
+  ]
+ }
+}

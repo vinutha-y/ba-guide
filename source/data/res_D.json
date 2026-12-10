@@ -1,0 +1,251 @@
+{
+ "M15": {
+  "why": "Stakeholder (10%) and Context (10%) round out the six BACCM-derived domains. Stakeholder tests communication, identifying roles/interests, and facilitating collaboration; Context tests recognising constraints, validating information quality, and applying relevant industry standards and frameworks — the 'everything around the project' domain.",
+  "concepts": [
+   "Stakeholder roles vs interests vs motivations",
+   "Tailoring communication to different stakeholders",
+   "Facilitating stakeholder collaboration and feedback",
+   "Recognising organisational and environmental constraints",
+   "Validating information quality and alignment",
+   "Applying industry standards and frameworks"
+  ],
+  "do": "Build a stakeholder map for your portfolio project scoring each stakeholder on influence and interest, then write one sentence per stakeholder on how you'd tailor your communication to them specifically (what a canteen staff member needs to hear is not what an admin sponsor needs to hear).",
+  "check": [
+   "What's the difference between a stakeholder's role, their interest, and their motivation — and why does the blueprint test all three separately?",
+   "Give one organisational constraint and one environmental constraint that could affect your portfolio project.",
+   "Why does 'validating information quality' belong in the Context domain rather than the Need domain?"
+  ],
+  "resources": [
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "Reused — read the Stakeholder (7.1-7.4) and Context (9.1-9.4) activity statements this time.",
+    "pick": false
+   },
+   {
+    "title": "Stakeholder Analysis Matrix Templates",
+    "url": "https://www.smartsheet.com/free-stakeholder-analysis-templates",
+    "type": "tool",
+    "source": "Smartsheet",
+    "level": "core",
+    "note": "Multiple formats (Excel/Word/PDF/PPT/Google) — pick one and reuse it consistently across your portfolio projects.",
+    "pick": true
+   },
+   {
+    "title": "Stakeholder Mapping Template (6-criteria scoring)",
+    "url": "https://simplystakeholders.com/stakeholder-mapping-template/",
+    "type": "tool",
+    "source": "Simply Stakeholders",
+    "level": "core",
+    "note": "Scores influence, interest, impact, criticality, effort and position — more rigorous than a simple 2x2 grid.",
+    "pick": false
+   },
+   {
+    "title": "How to crack the new ECBA Exam?",
+    "url": "https://www.youtube.com/watch?v=7ifWaArTVlM",
+    "type": "video",
+    "source": "unconfirmed channel — verify before trusting the name",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED for content] Reused — covers Stakeholder and Context as part of the full nine-domain walkthrough.",
+    "pick": false
+   }
+  ]
+ },
+ "M16": {
+  "why": "Excel is still the tool a BA reaches for first — pivot tables, lookups and conditional formatting answer most business questions before you ever need SQL or Power BI. This module is deliberately built from two courses stitched together, because the single best free Excel video found in this research has real, confirmed gaps (no INDEX/MATCH, no data validation, no What-If Analysis).",
+  "concepts": [
+   "Conditional formatting",
+   "PivotTables: rows/columns/values/filters",
+   "VLOOKUP, XLOOKUP, INDEX/MATCH",
+   "SUMIF/SUMIFS, COUNTIF/COUNTIFS",
+   "Data validation",
+   "What-If Analysis: Goal Seek, Scenario Manager",
+   "Dashboard building with slicers"
+  ],
+  "do": "Build one Excel dashboard from a dataset you create for your portfolio project (e.g. canteen orders by day/item/time slot): a pivot table, at least one XLOOKUP, one data-validation dropdown, and 2 slicers wired to your pivot charts.",
+  "check": [
+   "When would you use INDEX/MATCH instead of XLOOKUP, if XLOOKUP can already do almost everything VLOOKUP and INDEX/MATCH do?",
+   "What's the difference between a Goal Seek and a Scenario Manager analysis?",
+   "What's the fastest way to spot duplicate records before building a pivot table on messy data?"
+  ],
+  "resources": [
+   {
+    "title": "Learn Excel in Under 3 Hours | Pivot Tables, Lookups, Data Cleaning + Full Project",
+    "url": "https://www.youtube.com/watch?v=zXnQNytHCPM",
+    "type": "video",
+    "source": "Alex The Analyst",
+    "length": "~2h38m",
+    "level": "start",
+    "note": "[TRANSCRIPT-VERIFIED] Right single-sitting spine: conditional formatting, pivot tables, text/date functions, SUMIF/COUNTIF, VLOOKUP/XLOOKUP, data cleaning, and a full pivot dashboard with slicers. Confirmed absent: basic navigation/shortcuts, sort/filter as a standalone topic, INDEX/MATCH, data validation, What-If Analysis — use the Luke Barousse course below to fill those.",
+    "pick": true
+   },
+   {
+    "title": "Excel for Data Analytics - Full Course for Beginners",
+    "url": "https://www.youtube.com/watch?v=pCJ15nGFgVg",
+    "type": "video",
+    "source": "Luke Barousse",
+    "length": "~11h",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED] The gap-filler: confirmed to cover shortcuts, INDEX/MATCH, data validation (~1:00:00), and full What-If Analysis (~1:13:00) — everything Alex's video skips. Too long to watch end-to-end in a sprint; jump to the specific chapters you need.",
+    "pick": true
+   },
+   {
+    "title": "How to Create Pivot Table in Excel",
+    "url": "https://www.youtube.com/watch?v=PdJzy956wo4",
+    "type": "video",
+    "source": "Kevin Stratvert",
+    "length": "~9 min",
+    "level": "start",
+    "note": "[TRANSCRIPT-VERIFIED] Clean, chaptered single-topic refresher — data prep, insert pivot, sort/filter, pivot chart, slicer, timeline, in that exact order.",
+    "pick": false
+   },
+   {
+    "title": "Excel Dashboard like you have never seen before (full tutorial + sample files)",
+    "url": "https://www.youtube.com/watch?v=bG1Qha-Ii7A",
+    "type": "video",
+    "source": "Chandoo",
+    "length": "~42 min",
+    "level": "deep",
+    "note": "[TRANSCRIPT-VERIFIED] More advanced than a beginner dashboard — builds on Power Pivot/DAX and a pre-built data model, not plain pivot tables. Sequence this after you've touched Power Pivot in M18, not right after Alex's basic pivots.",
+    "pick": false
+   }
+  ]
+ },
+ "M17": {
+  "why": "A BA who can write a basic SQL query can sanity-check a developer's claim, pull their own data for a dashboard, and ask sharper questions in a requirements meeting — this is the single biggest differentiator the Bengaluru job-market research found between a generic BA and a 'technical BA' who gets paid more.",
+  "concepts": [
+   "SELECT/WHERE, wildcards and LIKE",
+   "Aggregate functions: COUNT, AVG, SUM + GROUP BY",
+   "INNER/LEFT/RIGHT JOIN",
+   "Subqueries",
+   "HAVING vs WHERE",
+   "CASE statements",
+   "Primary keys, foreign keys, normalisation (just enough to read a schema)"
+  ],
+  "do": "Using any free SQL sandbox (or the one from your Udemy course), write 8 queries against a sample dataset: one join, one GROUP BY with HAVING, one CASE statement, and one subquery. Write the business question each query answers in one sentence before you write the SQL.",
+  "check": [
+   "What's the difference between WHERE and HAVING, with an example of each?",
+   "Describe how you'd write a query to find the second-highest value in a column.",
+   "When would you use a CASE statement instead of a WHERE filter?"
+  ],
+  "resources": [
+   {
+    "title": "SQL Tutorial - Full Database Course for Beginners",
+    "url": "https://www.youtube.com/watch?v=HXV3zeQKqGY",
+    "type": "video",
+    "source": "freeCodeCamp",
+    "length": "~4h21m",
+    "level": "start",
+    "note": "[TRANSCRIPT-VERIFIED] Confirmed strong, complete spine: keys, CREATE TABLE, SELECT/WHERE, wildcards, UNION, aggregates/GROUP BY, all 4 JOIN types, subqueries, triggers, and a full ER-diagram-to-schema walkthrough. Confirmed absent by direct transcript check: HAVING and CASE statements are never taught — use the Alex The Analyst course below to close that gap.",
+    "pick": true
+   },
+   {
+    "title": "Learn SQL Beginner to Advanced in Under 4 Hours",
+    "url": "https://www.youtube.com/watch?v=OT1RErkfLNQ",
+    "type": "video",
+    "source": "Alex The Analyst",
+    "length": "~4h5m",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED] The gap-filler — confirmed to directly teach HAVING (with an explicit HAVING-vs-WHERE comparison) and CASE statements, plus a second pass on JOINs/wildcards. Treat the window-functions/CTE/stored-procedure tail as optional stretch material.",
+    "pick": true
+   }
+  ]
+ },
+ "M18": {
+  "why": "Power BI is where your Excel skills become something you can share with a stakeholder who will never open the spreadsheet. The one real gap confirmed in the best free beginner course — zero mentions of slicers — is directly the kind of interactivity a BA dashboard needs, so this module is built from two courses on purpose.",
+  "concepts": [
+   "Power Query editor: connecting and cleaning data",
+   "Table relationships and cardinality",
+   "DAX measures vs calculated columns",
+   "Conditional formatting and drill-down",
+   "Slicers and buttons for interactivity"
+  ],
+  "do": "Rebuild your M16 Excel dashboard in Power BI: import the same dataset, create at least one DAX measure (not just a calculated column), and add slicers so a viewer can filter by date range or category without touching the underlying data.",
+  "check": [
+   "What's the difference between a calculated column and a measure in DAX?",
+   "Why would you add a slicer instead of just building three separate charts for three time periods?",
+   "What does 'active vs inactive relationship' mean in the Power BI data model, and when would you want an inactive one?"
+  ],
+  "resources": [
+   {
+    "title": "Learn Power BI in Under 3 Hours | Formatting, Visualizations, Dashboards + Full Project",
+    "url": "https://www.youtube.com/watch?v=I0vQ_VLZTWg",
+    "type": "video",
+    "source": "Alex The Analyst",
+    "length": "~2h5m",
+    "level": "start",
+    "note": "[TRANSCRIPT-VERIFIED] Covers install, UI tour, Power Query intro, relationships/cardinality, DAX measures, conditional formatting, drill-down, and a styled dashboard project. Confirmed absent by direct transcript grep: zero mentions of slicers anywhere, and the instructor says outright 'we didn't do much data cleaning at all' — use the Luke Barousse course below to close both gaps.",
+    "pick": true
+   },
+   {
+    "title": "Power BI for Data Analytics - Full Course for Beginners",
+    "url": "https://www.youtube.com/watch?v=FwjaHCVNBWA",
+    "type": "video",
+    "source": "Luke Barousse",
+    "length": "~8h25m",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED] The gap-filler — its intro explicitly states it covers slicers and buttons, plus a proper Power Query/ETL chapter and DAX/data modelling chapter. Use this specifically for the interactivity and data-cleaning Alex's video skips.",
+    "pick": true
+   },
+   {
+    "title": "Get Started with Power BI (playlist)",
+    "url": "https://www.youtube.com/playlist?list=PLv2BtOtLblH13vCbf99BptWWk-EWx7QQG",
+    "type": "playlist",
+    "source": "Guy in a Cube",
+    "level": "start",
+    "note": "Official Microsoft-employee product-team playlist — trustworthy on what's 'best practice' vs merely 'possible' since they work on Power BI itself.",
+    "pick": false
+   },
+   {
+    "title": "Power Query Will Change the Way You Use Excel",
+    "url": "https://www.youtube.com/watch?v=6lBqYInBldk",
+    "type": "video",
+    "source": "Leila Gharani (XelPlus)",
+    "length": "~9 min",
+    "level": "start",
+    "note": "[TRANSCRIPT-VERIFIED] A well-made before/after motivational demo, not a how-to — confirmed it closes with a pitch for her paid course. Watch for the 'why,' not as a tutorial to follow along with.",
+    "pick": false
+   }
+  ]
+ },
+ "M19": {
+  "why": "A dashboard with every possible chart crammed in is a fresher mistake the interview-question research calls out directly — a good dashboard shows the few numbers that matter for one decision, laid out so the most important thing is seen first. This is the module where your Excel and Power BI skills turn into something that actually persuades someone.",
+  "concepts": [
+   "Dashboard vs report",
+   "Choosing the right chart for the question, not the data",
+   "Visual hierarchy: what's seen first",
+   "Design tricks: consistent spacing, canvas background, themes",
+   "Telling one story per dashboard, not ten"
+  ],
+  "do": "Take your M18 Power BI dashboard and cut it down to exactly 4 visuals that each answer one specific business question (e.g. for a canteen project: daily orders, peak hours, top items, cancellation rate). Write the one sentence each visual is supposed to answer, and remove anything that doesn't serve that sentence.",
+  "check": [
+   "What question does each visual on your dashboard answer — can you state it in one sentence per visual?",
+   "What's the difference between a dashboard and a report?",
+   "Name one design trick you can apply to your own dashboard right now."
+  ],
+  "resources": [
+   {
+    "title": "Excel Dashboard like you have never seen before (full tutorial + sample files)",
+    "url": "https://www.youtube.com/watch?v=bG1Qha-Ii7A",
+    "type": "video",
+    "source": "Chandoo",
+    "length": "~42 min",
+    "level": "deep",
+    "note": "[TRANSCRIPT-VERIFIED] Reused from M16 — this time watch specifically for the interactivity and layout choices (sparklines, slicers, conditional formatting), not the Power Pivot mechanics.",
+    "pick": false
+   },
+   {
+    "title": "5 DESIGN TRICKS that Make EVERY Power BI Report Look GREAT!",
+    "url": "https://www.youtube.com/watch?v=v6fP8gyCLLc",
+    "type": "video",
+    "source": "Guy in a Cube",
+    "level": "start",
+    "note": "[unverified — description only; transcript fetch failed] Five quick report-design tips from the Power BI product team (rounded corners, borders/shadows, canvas background, spacing, themes) per independent search confirmation — not transcript-verified, but from a highly credible source.",
+    "pick": false
+   }
+  ]
+ }
+}

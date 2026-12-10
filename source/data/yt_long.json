@@ -1,0 +1,599 @@
+{
+ "videos": [
+  {
+   "id": "50MooA33nlk",
+   "title": "What Does A Business Analyst Do? SIMPLIFIED!",
+   "series": "Role & Career",
+   "modules": ["M01"],
+   "usefulness": 5,
+   "summary": "Clear, confident role-clarity explainer for someone who has never done BA work — the recommended first watch in this whole guide."
+  },
+  {
+   "id": "L21_Rv-5tSo",
+   "title": "How To Get Your First Business Analyst Job (NO EXPERIENCE NEEDED!)",
+   "series": "Role & Career",
+   "modules": ["M25"],
+   "usefulness": 3,
+   "summary": "Entry-level-specific framing for a fresher with no prior BA job experience."
+  },
+  {
+   "id": "6sbN97gpaj4",
+   "title": "3 SIMPLE Steps On How To Become A Business Analyst In 2025!",
+   "series": "Role & Career",
+   "modules": ["M01"],
+   "usefulness": 2,
+   "summary": "Short career-entry framing; motivational context rather than a technique tutorial."
+  },
+  {
+   "id": "Jqfw708QV1Y",
+   "title": "What Tools And Techniques Does A Business Analyst Need To Know?",
+   "series": "Role & Career",
+   "modules": ["M01", "M04"],
+   "usefulness": 3,
+   "summary": "Overview of the toolset a BA uses across SDLC stages — orientation before the dedicated tools modules."
+  },
+  {
+   "id": "Atopg8RFGEY",
+   "title": "What Qualifications Do I Need To Become A BA - Business Analyst Training",
+   "series": "Role & Career",
+   "modules": ["M01"],
+   "usefulness": 2,
+   "summary": "Entry-point qualifications framing for someone considering the career."
+  },
+  {
+   "id": "ObCOPm-7SmY",
+   "title": "A Day in the Life of a Business Analyst - Agile Sprint Planning",
+   "series": "Role & Career",
+   "modules": ["M01", "M04", "M20"],
+   "usefulness": 4,
+   "summary": "Shows the BA role inside a real agile working day rather than as a dictionary definition."
+  },
+  {
+   "id": "6wJEtVMA3Io",
+   "title": "5 Powerful Requirement Gathering Techniques Every Business Analyst Should Know",
+   "series": "Requirements & Docs",
+   "modules": ["M05"],
+   "usefulness": 5,
+   "summary": "Laura Brandenburg's elicitation-technique teaching — the strongest single resource found for this topic."
+  },
+  {
+   "id": "Y1WknmP0HEk",
+   "title": "3 Situations that are Absolutely Perfect for Use Cases!",
+   "series": "Requirements & Docs",
+   "modules": ["M11"],
+   "usefulness": 4,
+   "summary": "Teaches when to reach for a use case rather than a user story, not just the template shape."
+  },
+  {
+   "id": "IuzV5w9idT8",
+   "title": "What makes a good user story?",
+   "series": "Requirements & Docs",
+   "modules": ["M10"],
+   "usefulness": 4,
+   "summary": "Practitioner-level quality criteria for a user story beyond the basic As a/I want/So that format."
+  },
+  {
+   "id": "cn2--7EcxiA",
+   "title": "Business Analyst Documents Breakdown: Requirements, Use Cases, and More",
+   "series": "Requirements & Docs",
+   "modules": ["M09"],
+   "usefulness": 4,
+   "summary": "One-stop map of which BA document is which — good pre-reading before studying each one individually."
+  },
+  {
+   "id": "Yzmdc-Lrvh8",
+   "title": "How to Build a Business Requirements Document (BRD) from Scratch | Complete Tutorial",
+   "series": "Requirements & Docs",
+   "modules": ["M09"],
+   "usefulness": 5,
+   "summary": "Full build-from-scratch BRD walkthrough — the most complete free BRD tutorial found in this research."
+  },
+  {
+   "id": "DzHo-32WWco",
+   "title": "SRS vs BRD | Business Requirements Vs Systems Requirements Document",
+   "series": "Requirements & Docs",
+   "modules": ["M09"],
+   "usefulness": 3,
+   "summary": "Clarifies a confusion almost every beginner has between SRS and BRD."
+  },
+  {
+   "id": "em-DP6XlSMI",
+   "title": "Business Requirement Document (BRD) Tutorial and EXAMPLE",
+   "series": "Requirements & Docs",
+   "modules": ["M09"],
+   "usefulness": 3,
+   "summary": "A second, independently-verified BRD walkthrough with a worked example, framed for ECBA/certification prep."
+  },
+  {
+   "id": "CciXn-Gr9po",
+   "title": "Part 1 - Business Analyst Interview Case Study: The BRD Framework That Gets Business Analysts Hired",
+   "series": "Project Case Study",
+   "modules": ["M09", "M24"],
+   "usefulness": 5,
+   "summary": "The only genuine two-part worked case study found in this research — builds a BRD framework angled at what actually gets BAs hired."
+  },
+  {
+   "id": "-jC5lqhf6Bs",
+   "title": "Part 2 - Business Analyst Case Study on Banking Application | Credit Union Loan Application System",
+   "series": "Project Case Study",
+   "modules": ["M24"],
+   "usefulness": 5,
+   "summary": "Continues Part 1's fictional banking project through to a worked continuation — the closest thing to a real end-to-end BA project in free form."
+  },
+  {
+   "id": "8xGNPr8cRco",
+   "title": "Jira Fundamentals Every Business Analyst Must Understand",
+   "series": "Process & Agile",
+   "modules": ["M20"],
+   "usefulness": 4,
+   "summary": "Framed specifically for a BA's use of Jira, not a generic developer-focused tutorial."
+  },
+  {
+   "id": "qhofF1G9Fgg",
+   "title": "Everything You Need To Know About Writing Epics in Jira | Business Analyst Training",
+   "series": "Process & Agile",
+   "modules": ["M20"],
+   "usefulness": 3,
+   "summary": "Specifically about how a BA writes and breaks down epics in Jira."
+  },
+  {
+   "id": "pwPf5ZF7WCM",
+   "title": "Decode Business Analyst Job Postings Like a Hiring Manager",
+   "series": "Interviews & Career",
+   "modules": ["M25"],
+   "usefulness": 4,
+   "summary": "Teaches how to read what a job listing really wants before applying."
+  },
+  {
+   "id": "aewxnxd3A-I",
+   "title": "Part 1: Difficult Business Analyst Interview Questions That You Weren't Prepared For!",
+   "series": "Interviews & Career",
+   "modules": ["M25"],
+   "usefulness": 4,
+   "summary": "Goes beyond generic Q&A lists into the actually-hard interview questions."
+  },
+  {
+   "id": "aTSorNXcnU8",
+   "title": "The Business Analyst Job Market Is Broken — Here's How to Survive in 2026!",
+   "series": "Interviews & Career",
+   "modules": ["M25"],
+   "usefulness": 3,
+   "summary": "Current, realistic 2026 framing of the job market she's about to enter."
+  },
+  {
+   "id": "5WbHy_nctbM",
+   "title": "Why AI Will Not Replace Business Analysts - Here's What You Need to Know To Stay Relevant!",
+   "series": "Interviews & Career",
+   "modules": ["M25"],
+   "usefulness": 2,
+   "summary": "Career-positioning framing relevant to someone coming from an AI/Data Science background."
+  },
+  {
+   "id": "dOX70J-5DWc",
+   "title": "How Jira help in Business Analysis? | Jira software for BA",
+   "series": "Process & Agile",
+   "modules": ["M20"],
+   "usefulness": 3,
+   "summary": "A second, independent explanation of Jira for BAs."
+  },
+  {
+   "id": "qZYpDvd4lHs",
+   "title": "Top 5 Tools Every Business Analyst Must Learn",
+   "series": "Role & Career",
+   "modules": ["M16"],
+   "usefulness": 2,
+   "summary": "Overview of the tool stack a working BA is expected to know."
+  },
+  {
+   "id": "QuibZVR3cks",
+   "title": "How Business Analysts Work in Real Projects | End-to-End BA Workflow",
+   "series": "Project Case Study",
+   "modules": ["M04", "M24"],
+   "usefulness": 5,
+   "summary": "Recent (2026) upload explicitly framed as an end-to-end BA workflow — good structural reference for sequencing a portfolio project."
+  },
+  {
+   "id": "lYvDxApUGoo",
+   "title": "How to build a Business Analyst Project Portfolio | What employers want in the portfolio?",
+   "series": "Project Case Study",
+   "modules": ["M24", "M25"],
+   "usefulness": 4,
+   "summary": "Most direct, title-matched portfolio-building tutorial found in this research."
+  },
+  {
+   "id": "aaP_tltg6eY",
+   "title": "HOW TO TACKLE BUSINESS ANALYST INTERVIEW QUESTIONS",
+   "series": "Interviews & Career",
+   "modules": ["M25"],
+   "usefulness": 3,
+   "summary": "A second, independent interview-prep framing from Techcanvass."
+  },
+  {
+   "id": "mnDyFsMyjUE",
+   "title": "BABOK Guide: IIBA Certification (CBAP, CCBA, ECBA) Study Strategy",
+   "series": "ECBA Blueprint",
+   "modules": ["M23"],
+   "usefulness": 3,
+   "summary": "[TRANSCRIPT-VERIFIED] Blueprint-agnostic study-strategy advice; its exam-structure framing leans retired-blueprint-shaped, so use it only for the generic study-skills and competency content, not domain weightings."
+  },
+  {
+   "id": "nQB0RTqUu2o",
+   "title": "Entry Certificate in Business Analysis (ECBA) Certification Training - Session 1 - Introduction",
+   "series": "ECBA Blueprint",
+   "modules": ["M02"],
+   "usefulness": 2,
+   "summary": "[TRANSCRIPT-VERIFIED] Generic BABOK/intro content, too short to establish which blueprint version it teaches."
+  },
+  {
+   "id": "ExmGrEBM-cA",
+   "title": "Mastering ECBA 2025: Key Changes in the IIBA Blueprint Explained",
+   "series": "ECBA Blueprint",
+   "modules": ["M02", "M03"],
+   "usefulness": 4,
+   "summary": "[TRANSCRIPT-VERIFIED] Explicitly explains that per-knowledge-area weighting was removed and discusses the restructured syllabus."
+  },
+  {
+   "id": "QODVGN6bZhQ",
+   "title": "Changes To ECBA Exam Pattern From July 2025",
+   "series": "ECBA Blueprint",
+   "modules": ["M02", "M03"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED] Short and accurate: 75-minute exam (was 60), reference material now includes The Business Analysis Standard, significant increased focus on BACCM."
+  },
+  {
+   "id": "UrDBtn5WYUQ",
+   "title": "ECBA Certification Guide 2025",
+   "series": "ECBA Blueprint",
+   "modules": ["M02", "M03", "M12", "M15"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED] The clearest short video found: explicitly states the exam is 75 minutes, situation-based, blueprint mapped to BACCM not the six knowledge areas, and names Domain 1 at 20%."
+  },
+  {
+   "id": "7ifWaArTVlM",
+   "title": "How to crack the new ECBA Exam?",
+   "series": "ECBA Blueprint",
+   "modules": ["M03", "M06", "M12", "M15"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED for content, channel unconfirmed] Names all nine domains and the 75-minute format correctly — the longest, most structurally complete current-blueprint video found."
+  },
+  {
+   "id": "8-z4peD0zoI",
+   "title": "BABOK Guide V3 Summary and Content Overview — Business Analysis Knowledge Areas",
+   "series": "ECBA Blueprint",
+   "modules": ["M02"],
+   "usefulness": 3,
+   "summary": "[TRANSCRIPT-VERIFIED] Content overview of all 6 old knowledge areas — useful BABOK content, organised by KA rather than by domain."
+  },
+  {
+   "id": "zXnQNytHCPM",
+   "title": "Learn Excel in Under 3 Hours | Pivot Tables, Lookups, Data Cleaning + Full Project",
+   "series": "Excel",
+   "modules": ["M16"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED] Conditional formatting, pivot tables, text/date functions, SUMIF/COUNTIF, VLOOKUP/XLOOKUP, data cleaning, full dashboard with slicers. Confirmed gaps: no INDEX/MATCH, no data validation, no What-If Analysis.",
+   "chapters": [
+    {"t": "0:00", "label": "Conditional formatting", "module": "M16"},
+    {"t": "24:00", "label": "PivotTables", "module": "M16"},
+    {"t": "56:00", "label": "Formulas: TRIM, IF, SUMIF, COUNTIF", "module": "M16"},
+    {"t": "78:39", "label": "VLOOKUP then XLOOKUP in depth", "module": "M16"}
+   ]
+  },
+  {
+   "id": "pCJ15nGFgVg",
+   "title": "Excel for Data Analytics - Full Course for Beginners",
+   "series": "Excel",
+   "modules": ["M16"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED] The gap-filler course: shortcuts, INDEX/MATCH, data validation, and full What-If Analysis (Goal Seek, Scenario Manager, Data Table, Solver), plus Power Query/Power Pivot and two capstone projects."
+  },
+  {
+   "id": "PdJzy956wo4",
+   "title": "How to Create Pivot Table in Excel",
+   "series": "Excel",
+   "modules": ["M16"],
+   "usefulness": 4,
+   "summary": "[TRANSCRIPT-VERIFIED] Clean, chaptered single-topic refresher: data prep, insert pivot, sort/filter, pivot chart, slicer, timeline."
+  },
+  {
+   "id": "bG1Qha-Ii7A",
+   "title": "Excel Dashboard like you have never seen before (full tutorial + sample files)",
+   "series": "Excel",
+   "modules": ["M16", "M19"],
+   "usefulness": 4,
+   "summary": "[TRANSCRIPT-VERIFIED] Real interactive dashboard, but more advanced than beginner: depends on Power Pivot/DAX and a pre-modelled dataset, not plain pivot tables."
+  },
+  {
+   "id": "GzUzEDW6sY0",
+   "title": "Our First VBA Application in Excel - VBA Crash Course",
+   "series": "Excel",
+   "modules": ["M16"],
+   "usefulness": 2,
+   "summary": "[TRANSCRIPT-VERIFIED] Not a standalone intro — this is the capstone of a multi-day Chandoo VBA mini-series assuming prior lessons on variables, loops and conditions already happened."
+  },
+  {
+   "id": "HXV3zeQKqGY",
+   "title": "SQL Tutorial - Full Database Course for Beginners",
+   "series": "SQL",
+   "modules": ["M17"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED] Database/key fundamentals, CREATE TABLE, SELECT/WHERE, wildcards, UNION, aggregates/GROUP BY, all 4 JOIN types, subqueries, triggers, ER-diagram-to-schema design. Confirmed absent: HAVING and CASE statements."
+  },
+  {
+   "id": "OT1RErkfLNQ",
+   "title": "Learn SQL Beginner to Advanced in Under 4 Hours",
+   "series": "SQL",
+   "modules": ["M17"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED] The gap-filler: explicitly teaches HAVING (with a direct HAVING-vs-WHERE comparison) and CASE statements, plus JOINs and wildcards again."
+  },
+  {
+   "id": "I0vQ_VLZTWg",
+   "title": "Learn Power BI in Under 3 Hours | Formatting, Visualizations, Dashboards + Full Project",
+   "series": "Power BI",
+   "modules": ["M18"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED] Install/UI tour, Power Query intro, relationships/cardinality, DAX measures, conditional formatting, drill-down, styled dashboard project. Confirmed absent: zero mentions of slicers anywhere in the transcript."
+  },
+  {
+   "id": "FwjaHCVNBWA",
+   "title": "Power BI for Data Analytics - Full Course for Beginners",
+   "series": "Power BI",
+   "modules": ["M18"],
+   "usefulness": 5,
+   "summary": "[TRANSCRIPT-VERIFIED] The gap-filler: explicitly covers slicers and buttons, plus a full Power Query/ETL chapter and a DAX/data-modelling chapter."
+  },
+  {
+   "id": "7ZMQZ0UUuTs",
+   "title": "Why Is Everyone Switching to Power BI?",
+   "series": "Power BI",
+   "modules": ["M18"],
+   "usefulness": 2,
+   "summary": "[TRANSCRIPT-VERIFIED] A 'why Power BI' motivational pitch, not a tutorial — ends with a pitch for a paid course."
+  },
+  {
+   "id": "6lBqYInBldk",
+   "title": "Power Query Will Change the Way You Use Excel",
+   "series": "Power BI",
+   "modules": ["M18"],
+   "usefulness": 2,
+   "summary": "[TRANSCRIPT-VERIFIED] A well-made before/after demo of Power Query's value, narrated over fast B-roll, closing with a paid-course pitch — good motivation, not a how-to."
+  },
+  {
+   "id": "v6fP8gyCLLc",
+   "title": "5 DESIGN TRICKS that Make EVERY Power BI Report Look GREAT!",
+   "series": "Power BI",
+   "modules": ["M19"],
+   "usefulness": 3,
+   "summary": "[unverified — description only; transcript fetch failed] Five quick report-design tips from the Power BI product team, per independent search confirmation."
+  },
+  {
+   "id": "VcPK3Me-Bu0",
+   "title": "Procept - Business Capability Analysis (BABOK 10.6)",
+   "series": "BABOK Techniques",
+   "modules": ["M22"],
+   "usefulness": 2,
+   "summary": "[unverified — description only]"
+  },
+  {
+   "id": "J76I1Wt3Vs8",
+   "title": "Business Rules Analysis",
+   "series": "BABOK Techniques",
+   "modules": ["M22"],
+   "usefulness": 2,
+   "summary": "[unverified — description only, channel not independently confirmed as Procept]"
+  },
+  {
+   "id": "xFg_p_4JPdE",
+   "title": "Procept - Data Modeling (BABOK 10.15)",
+   "series": "BABOK Techniques",
+   "modules": ["M22"],
+   "usefulness": 2,
+   "summary": "[unverified — description only]"
+  },
+  {
+   "id": "ks7tMrmsZOY",
+   "title": "Procept - Process Analysis (BABOK 10.34)",
+   "series": "BABOK Techniques",
+   "modules": ["M22"],
+   "usefulness": 2,
+   "summary": "[unverified — description only]"
+  },
+  {
+   "id": "kf-nqiyDNUs",
+   "title": "Procept - Stakeholder Personas (BABOK 10.43.4)",
+   "series": "BABOK Techniques",
+   "modules": ["M22"],
+   "usefulness": 2,
+   "summary": "[unverified — description only]"
+  },
+  {
+   "id": "F42OS74ORI0",
+   "title": "Role of User Acceptance Testing (UAT) for Business Analysts",
+   "series": "Process & Agile",
+   "modules": ["M21"],
+   "usefulness": 2,
+   "summary": "[unverified — channel attribution not confirmed] Directly on-topic for BA-specific UAT responsibilities by title, but the channel could not be independently confirmed this research pass."
+  }
+ ],
+ "insights": [
+  {
+   "title": "The exam didn't just get harder — it got restructured",
+   "body": "Before 21 July 2025, the ECBA exam scored you against the six BABOK knowledge areas. The current blueprint drops that structure entirely and organises the exam around BACCM (Change, Need, Solution, Stakeholder, Value, Context) plus three foundational domains drawn from The Business Analysis Standard. Studying from pre-2025 material will teach you real BABOK content but will calibrate your sense of 'what the exam is about' wrong.",
+   "id": "QODVGN6bZhQ",
+   "t": "0:00"
+  },
+  {
+   "title": "Why the exam grew from 60 to 75 minutes",
+   "body": "IIBA specifically extended the time limit to give more reading time for situation-based question stems — a signal that the exam leans on scenario reasoning, not just recall. Budget your practice time the same way: don't just memorise definitions, practice reading a mini-scenario and picking the one answer that applies the concept correctly.",
+   "id": "QODVGN6bZhQ",
+   "t": "1:10"
+  },
+  {
+   "title": "The Business Analysis Standard is not optional reading",
+   "body": "Domains 1-3 (40% of the exam combined) are drawn from The Business Analysis Standard, a shorter companion document most pre-2025 study material never mentions because it didn't matter to the old exam. Under-preparing on the Standard specifically is one of the most commonly cited failure reasons for the new blueprint.",
+   "id": "UrDBtn5WYUQ"
+  },
+  {
+   "title": "A vendor got the new blueprint actively wrong — twice, in opposite directions",
+   "body": "Adaptive US's blog claims IIBA 'reinstated' Strategy Analysis and Solution Evaluation as scored knowledge areas in 2025 — this is not true; neither appears anywhere in the official blueprint. Their own free-questions page makes the opposite error, claiming those same two areas are explicitly 'excluded' — which is also a category error, since the current exam isn't organised by knowledge area at all. Treat all Adaptive US ECBA content with real skepticism until you've checked a specific page against the official blueprint PDF yourself.",
+   "id": "7b8NNBtxfSE"
+  },
+  {
+   "title": "Alex's Excel course skips three things you'll actually need",
+   "body": "The most popular free 3-hour Excel course covers conditional formatting, pivot tables and VLOOKUP/XLOOKUP in real depth — but a direct transcript check confirms zero mentions of INDEX/MATCH, data validation, or What-If Analysis anywhere in it. Luke Barousse's longer course covers all three; jump straight to those chapters rather than rewatching the whole thing.",
+   "id": "zXnQNytHCPM"
+  },
+  {
+   "title": "The most popular free SQL course never teaches HAVING",
+   "body": "freeCodeCamp's 4-hour SQL course is a genuinely strong, complete beginner spine — but GROUP BY is taught without its standard filtering partner. A direct transcript grep confirms HAVING and CASE statements are never mentioned. Alex The Analyst's advanced SQL course closes exactly this gap with a direct HAVING-vs-WHERE comparison.",
+   "id": "HXV3zeQKqGY"
+  },
+  {
+   "title": "The most popular free Power BI course has zero slicers",
+   "body": "A direct transcript grep of Alex The Analyst's 'Learn Power BI in Under 3 Hours' found not one mention of slicers anywhere — the interactivity in that video comes from drill-down and conditional formatting only. The instructor even says near the end 'we didn't do much data cleaning at all.' Luke Barousse's longer course explicitly covers slicers and buttons in its intro.",
+   "id": "I0vQ_VLZTWg"
+  },
+  {
+   "title": "A 'VBA crash course' that assumes three days of prior lessons",
+   "body": "Chandoo's 'Our First VBA Application in Excel' is often linked as a standalone intro, but the creator opens by saying 'during the last 3 days we have been learning about variables, loops, conditions, objects, simple macros' — it's the capstone of a multi-part series, not a from-zero starting point. If you want to use it, find the earlier lessons in the same playlist first.",
+   "id": "GzUzEDW6sY0"
+  },
+  {
+   "title": "The only genuine two-part worked BA case study found",
+   "body": "Across every channel researched, only one resource carries a single fictional project from a BRD through to a full case-study continuation: Karaleise's two-part 'Credit Union Loan Application System' series. Part 1 builds the BRD framework specifically angled at what gets BAs hired; Part 2 continues the same project. Use it as the structural template for your own M24 portfolio project writeup.",
+   "id": "CciXn-Gr9po"
+  },
+  {
+   "title": "Power Query and Power Query demo videos are not the same thing",
+   "body": "Leila Gharani's short Power Query video is a genuinely well-made before/after demo of why Power Query beats a messy VLOOKUP+MID+TRIM approach — but it's narrated fast, over B-roll, with no pause-and-follow-along steps, and closes with a pitch for her paid course. Good for the 'why', but don't expect to learn the mechanics from it the way you would from a slower, chaptered tutorial.",
+   "id": "6lBqYInBldk"
+  }
+ ],
+ "interview_qa": [
+  {
+   "q": "What does a business analyst do day to day?",
+   "a": "A BA bridges business needs and technical solutions — gathering requirements from stakeholders, documenting them clearly (BRDs, user stories), and making sure what gets built actually solves the business problem. Day to day this means stakeholder meetings, writing/refining requirements, creating process maps or wireframes, and validating delivered work against what was asked for.",
+   "module": "M01"
+  },
+  {
+   "q": "What is a BRD and what does it contain?",
+   "a": "A Business Requirements Document captures the high-level business need — the 'why' of a project — including business objectives, scope, stakeholders, assumptions, constraints, and the business requirements themselves, usually with a sign-off section. It's written for business stakeholders, not developers, so it avoids technical jargon.",
+   "module": "M09"
+  },
+  {
+   "q": "What is an FRD and how does it differ from a BRD?",
+   "a": "The FRD is the 'how' — it translates the BRD's business requirements into specific system behaviours, like 'the system shall allow a user to filter the menu by category.' The BRD is for business stakeholders; the FRD is the contract between business and the technical team. Each FRD item should be traceable back to a BRD requirement.",
+   "module": "M09"
+  },
+  {
+   "q": "What are functional vs non-functional requirements?",
+   "a": "Functional requirements describe what the system should do — e.g. 'the system must let a customer place an order and pay online.' Non-functional requirements describe how well it does it — performance, security, usability — e.g. 'the order confirmation page must load within 2 seconds.' Both matter, but non-functional ones often separate adequate solutions from good ones.",
+   "module": "M06"
+  },
+  {
+   "q": "What is a Requirements Traceability Matrix (RTM) and why use it?",
+   "a": "An RTM maps every requirement to its source, its design element, and its test case, so nothing gets missed or built without justification. It's especially useful when a requirement changes — you can immediately see what downstream artifacts (design, test cases) are affected.",
+   "module": "M11"
+  },
+  {
+   "q": "What elicitation techniques do you know?",
+   "a": "The main ones are interviews, workshops/JAD sessions, surveys, document analysis, observation, brainstorming, and prototyping — each suited to different situations: interviews for depth, surveys for breadth, observation when users can't articulate their own process.",
+   "module": "M05"
+  },
+  {
+   "q": "How do you handle conflicting requirements from two stakeholders?",
+   "a": "First clarify both requirements fully rather than assuming conflict, since sometimes it's a communication gap, not a real conflict. If it is a genuine conflict, bring both stakeholders together (or escalate to the right decision-maker) with the business objective as the tie-breaker, and document the final decision with rationale.",
+   "module": "M08"
+  },
+  {
+   "q": "What is a use case, and what are its components?",
+   "a": "A use case describes how an actor (user or system) interacts with a system to achieve a specific goal, including preconditions, the main flow, alternate/exception flows, and postconditions. It's more structured than a user story and better suited to systems with complex interaction logic.",
+   "module": "M11"
+  },
+  {
+   "q": "What's the difference between a use case and a user story?",
+   "a": "A use case is detailed and flow-based, good for complex, multi-step interactions; a user story is a short, single sentence of value ('As a student, I want to pre-order lunch so that I skip the queue') backed by acceptance criteria, suited to Agile delivery in small increments.",
+   "module": "M10"
+  },
+  {
+   "q": "What is MoSCoW prioritization?",
+   "a": "It's a technique to categorize requirements as Must have, Should have, Could have, and Won't have (this time), so the team agrees on what's non-negotiable versus nice-to-have before development starts. It's useful for managing scope when time or budget is limited.",
+   "module": "M07"
+  },
+  {
+   "q": "What is a user story and the 'As a / I want / So that' format?",
+   "a": "It's a lightweight way to express a requirement from the user's perspective: who wants it, what they want, and why — the 'why' is what keeps the team focused on value rather than just output.",
+   "module": "M10"
+  },
+  {
+   "q": "What are acceptance criteria?",
+   "a": "They're the specific, testable conditions a story must meet to be considered complete — often written in Given/When/Then format. They remove ambiguity about what 'done' means and double as the basis for UAT test cases.",
+   "module": "M10"
+  },
+  {
+   "q": "What is INVEST for user stories?",
+   "a": "INVEST stands for Independent, Negotiable, Valuable, Estimable, Small, Testable — a checklist for whether a story is well-written. If a story fails on 'Independent' or 'Small,' it usually needs to be split.",
+   "module": "M10"
+  },
+  {
+   "q": "Explain the Scrum ceremonies.",
+   "a": "Sprint planning sets what the team commits to for the sprint; the daily standup is a short sync on progress and blockers; the sprint review demos completed work to stakeholders; and the retrospective is the team reflecting on what to improve. A BA is usually central to planning (clarifying stories) and review (validating against acceptance criteria).",
+   "module": "M20"
+  },
+  {
+   "q": "What's the BA's role on a Scrum team?",
+   "a": "The BA typically owns requirement clarity — writing and refining stories, answering developer questions, validating output in review — while a Product Owner owns backlog priorities and business value decisions; in smaller teams these roles sometimes merge, but in larger teams a BA supports the PO rather than replacing them.",
+   "module": "M20"
+  },
+  {
+   "q": "What is BPMN and why do BAs use it?",
+   "a": "BPMN (Business Process Model and Notation) is a standard visual language for mapping how work flows across people, systems and decisions, using events, activities, gateways, flows, and swimlanes. A picture of the process surfaces bottlenecks and handoff issues faster than a text description.",
+   "module": "M14"
+  },
+  {
+   "q": "Difference between AS-IS and TO-BE process maps?",
+   "a": "AS-IS documents the current process exactly as it happens today, including its inefficiencies; TO-BE documents the improved process after the solution is implemented. Comparing the two makes the business case for change concrete and visible rather than abstract.",
+   "module": "M13"
+  },
+  {
+   "q": "What's the difference between WHERE and HAVING in SQL?",
+   "a": "WHERE filters individual rows before any grouping happens; HAVING filters groups after a GROUP BY aggregation. For example, WHERE price > 100 filters rows, while HAVING COUNT(*) > 5 filters groups that have more than 5 rows. Use WHERE whenever possible since it's generally more efficient, and HAVING only when the filter condition depends on an aggregate.",
+   "module": "M17"
+  },
+  {
+   "q": "Explain SQL JOINs.",
+   "a": "INNER JOIN returns only matching rows from both tables; LEFT JOIN returns all rows from the left table plus matches from the right (nulls where there's no match); RIGHT JOIN is the mirror of that; FULL JOIN returns all rows from both, matched where possible.",
+   "module": "M17"
+  },
+  {
+   "q": "What are pivot tables used for in Excel?",
+   "a": "Pivot tables let you summarize and reorganize large datasets quickly — grouping, counting, averaging, or summing values by category — without writing formulas.",
+   "module": "M16"
+  },
+  {
+   "q": "What's a dashboard and what makes a good one?",
+   "a": "A dashboard is a visual summary of key metrics designed for quick decision-making, and a good one shows the few numbers that actually matter to its specific audience, laid out so the most important thing is seen first, with consistent, uncluttered visuals. A common fresher mistake is cramming every possible chart in instead of asking 'what decision does this dashboard support?'",
+   "module": "M19"
+  },
+  {
+   "q": "A stakeholder keeps changing requirements mid-sprint — what do you do?",
+   "a": "Don't just accept or reject the change — first understand why it's changing (new information? miscommunication earlier?), then assess its impact on the current sprint's commitments using the RTM, and bring that impact back to the stakeholder and the team so the decision to accept, defer, or reject the change is made with full visibility, not silently.",
+   "module": "M08"
+  },
+  {
+   "q": "The client wants a feature that's technically infeasible — how do you handle the conversation?",
+   "a": "First confirm with the technical team exactly why it's infeasible (cost? time? platform limits?), then go back to the client with that context plus 1-2 alternative ways to achieve the same underlying business goal, rather than a flat 'no.'",
+   "module": "M12"
+  },
+  {
+   "q": "Tell me about a time you had to explain something technical to a non-technical person.",
+   "a": "In my final-year project I had to explain a machine-learning model's output to teammates without a technical background; I translated the model's confidence score into a simple 'how sure are we' scale with real examples instead of statistics, which let the team make a decision without needing to understand the math.",
+   "module": "M01"
+  },
+  {
+   "q": "Why do you want to be a BA, coming from an AI & Data Science background?",
+   "a": "I enjoy the analytical and data side of my degree, but what I actually enjoy most is understanding a problem clearly enough to explain it to someone else and help them decide what to do about it — which is closer to business analysis than to building the models themselves. My AI/DS training lets me read a dataset or a system constraint without needing it explained to me, which most BAs without a technical background can't do.",
+   "module": "M25"
+  }
+ ]
+}

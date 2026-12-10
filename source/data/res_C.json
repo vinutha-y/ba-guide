@@ -1,0 +1,251 @@
+{
+ "M10": {
+  "why": "In any Agile-delivered project, the user story — not the BRD — is the day-to-day unit of requirement, and acceptance criteria are what makes 'done' unambiguous. The interview question bank spends three full questions on this (INVEST, acceptance criteria, the As a/I want/So that format) because interviewers use it to check whether you've actually written one, not just read about it.",
+  "concepts": [
+   "As a / I want / So that format",
+   "Acceptance criteria and Given/When/Then",
+   "INVEST: Independent, Negotiable, Valuable, Estimable, Small, Testable",
+   "Splitting a story that fails INVEST",
+   "Epic vs feature vs story vs task"
+  ],
+  "do": "Write 8 user stories for your portfolio project, each with 3 acceptance criteria in Given/When/Then format. Run each story through the INVEST checklist and split any that fail on 'Small' or 'Independent.'",
+  "check": [
+   "What does the 'So that' clause protect against if a team skips it?",
+   "Give an example of a story that fails INVEST's 'Independent' test and explain why.",
+   "Write acceptance criteria in Given/When/Then for one of your own stories."
+  ],
+  "resources": [
+   {
+    "title": "What makes a good user story?",
+    "url": "https://www.youtube.com/watch?v=IuzV5w9idT8",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "start",
+    "note": "Practitioner-level quality criteria for a user story, not just the format — start here.",
+    "pick": true
+   },
+   {
+    "title": "User Story Template (incl. 20 worked examples)",
+    "url": "https://bba.institute/user-story-template/",
+    "type": "tool",
+    "source": "BBA Institute",
+    "level": "core",
+    "note": "20 worked examples to compare your own stories against — useful to check you're not writing stories that are secretly requirements in disguise.",
+    "pick": false
+   },
+   {
+    "title": "User Story Templates",
+    "url": "https://www.smartsheet.com/user-story-templates",
+    "type": "tool",
+    "source": "Smartsheet",
+    "level": "core",
+    "note": "Multiple variants including epic-level and SAFe formats, free to download.",
+    "pick": false
+   },
+   {
+    "title": "User Story Generator (Given-When-Then)",
+    "url": "https://myuxacademy.com/tools/user-story-generator/",
+    "type": "interactive",
+    "source": "MyUX Academy",
+    "level": "start",
+    "note": "Interactive tool for drafting the As a/I want/So that + acceptance-criteria structure quickly while you're still learning the shape of it.",
+    "pick": false
+   }
+  ]
+ },
+ "M11": {
+  "why": "Use cases handle interaction logic too complex for a single story card, and a Requirements Traceability Matrix (RTM) is what proves every requirement actually led somewhere — both are named directly in the interview question bank and both are expected artifacts in a credible portfolio project.",
+  "concepts": [
+   "Use case components: actors, pre/post-conditions, main flow, alternate/exception flows",
+   "When to use a use case vs a user story",
+   "Requirements Traceability Matrix: requirement -> design -> test case",
+   "Using an RTM to assess change impact"
+  ],
+  "do": "Pick the most complex interaction in your portfolio project (e.g. 'process a refund' with multiple branching outcomes) and write it as a full use case with at least one alternate flow. Then build an RTM linking your BRD requirements through to this use case and a UAT test case.",
+  "check": [
+   "Why would you choose a use case over a user story for a particular interaction?",
+   "What three things does each row of an RTM typically link together?",
+   "If a requirement changes, how does an RTM help you figure out what else needs re-checking?"
+  ],
+  "resources": [
+   {
+    "title": "3 Situations that are Absolutely Perfect for Use Cases!",
+    "url": "https://www.youtube.com/watch?v=Y1WknmP0HEk",
+    "type": "video",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "Teaches *when* to reach for a use case, not just the template — the more useful lesson of the two.",
+    "pick": true
+   },
+   {
+    "title": "How to Write a Use Case: Template + Tutorial",
+    "url": "https://www.bridging-the-gap.com/what-is-a-use-case/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "Jargon-free walkthrough, written for someone with no coding background — a good fit for your situation.",
+    "pick": false
+   },
+   {
+    "title": "Free Use Case Template",
+    "url": "https://www.bridging-the-gap.com/uctemplate/",
+    "type": "tool",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "The actual downloadable template to build your use case in, not just a video.",
+    "pick": false
+   },
+   {
+    "title": "Requirements Traceability Matrix Template",
+    "url": "https://rtmify.io/download",
+    "type": "tool",
+    "source": "RTMify",
+    "level": "core",
+    "note": "No account or email required; 4 tabs covering requirement, design, test-case and status columns.",
+    "pick": true
+   },
+   {
+    "title": "Requirements Traceability Matrix Template",
+    "url": "https://traceabledocs.com/templates/requirements-traceability-matrix",
+    "type": "tool",
+    "source": "Traceable Docs",
+    "level": "core",
+    "note": "Comes with pre-filled coverage formulas — use as a second option if RTMify's layout doesn't fit your project.",
+    "pick": false
+   }
+  ]
+ },
+ "M12": {
+  "why": "Solution (10%) and Value (10%) are two of the six BACCM-derived domains — together they test whether you can evaluate whether a proposed solution actually works and whether it actually delivers the value it promised. A solution can satisfy every requirement and still fail to deliver value.",
+  "concepts": [
+   "Solution validation basics",
+   "Evaluating solution options: feasibility, risk",
+   "Supporting scope definition and planning",
+   "Confirming desired outcomes align with business objectives",
+   "Defining KPIs aligned with value"
+  ],
+  "do": "For your portfolio project, write one paragraph on how you'd validate the delivered solution actually solves the original business problem (not just 'does it work technically'), and define 2-3 KPIs that would prove the value was realised (e.g. 'average queue wait time drops below 5 minutes').",
+  "check": [
+   "What's the difference between 'the solution works' and 'the solution delivers value'?",
+   "Name one feasibility risk and one adoption risk for a solution you'd propose to your portfolio project's business problem.",
+   "What makes a KPI 'aligned with value' rather than just a vanity metric?"
+  ],
+  "resources": [
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "Reused — read the Solution (6.1-6.4) and Value (8.1-8.4) activity statements this time.",
+    "pick": true
+   },
+   {
+    "title": "ECBA Certification Guide 2025",
+    "url": "https://www.youtube.com/watch?v=UrDBtn5WYUQ",
+    "type": "video",
+    "source": "Adaptive US",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED] Reused — covers Solution and Value as part of its accurate domain walkthrough.",
+    "pick": false
+   },
+   {
+    "title": "How to crack the new ECBA Exam?",
+    "url": "https://www.youtube.com/watch?v=7ifWaArTVlM",
+    "type": "video",
+    "source": "unconfirmed channel — verify before trusting the name",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED for content] Reused — same nine-domain walkthrough, useful for Solution/Value specifically.",
+    "pick": false
+   }
+  ]
+ },
+ "M13": {
+  "why": "Comparing the current process (As-Is) to the proposed one (To-Be) is the single clearest way to make a business case visible rather than abstract — and it's the pairing most portfolio-review guides specifically call out as impressive when done well.",
+  "concepts": [
+   "Process mapping: a 7-step method",
+   "As-Is analysis: documenting the current process including its inefficiencies",
+   "To-Be analysis: the improved process after the solution",
+   "Using the As-Is/To-Be comparison in a business case"
+  ],
+  "do": "Map your portfolio project's current process (As-Is) step by step, including every inefficiency (queues, manual steps, delays), then map the To-Be version after your proposed solution. Put them side by side and annotate exactly which steps your solution removes or changes.",
+  "check": [
+   "Why is it important to document inefficiencies honestly in the As-Is map rather than skipping to the fix?",
+   "What specifically turns an As-Is/To-Be comparison into a business case?",
+   "What's one process step in your project that a To-Be map removes entirely?"
+  ],
+  "resources": [
+   {
+    "title": "How to Draw a Process Map (7-step method)",
+    "url": "https://www.bridging-the-gap.com/process-map/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "The most rigorous free process-mapping method found in this research, with an embedded video walkthrough.",
+    "pick": true
+   },
+   {
+    "title": "How to Analyze an 'As Is' Business Process",
+    "url": "https://www.bridging-the-gap.com/as-is-business-process/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "Direct match for the As-Is half of this module.",
+    "pick": false
+   },
+   {
+    "title": "How to Analyze a 'To Be' Business Process",
+    "url": "https://www.bridging-the-gap.com/to-be-business-process/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "Direct match for the To-Be half — read right after the As-Is article.",
+    "pick": false
+   }
+  ]
+ },
+ "M14": {
+  "why": "A picture of a process surfaces bottlenecks and handoff problems faster than a paragraph does — BPMN (Business Process Model and Notation) is the standard visual language for this, and swimlanes specifically show who does what, which is exactly the kind of thing interviewers ask about.",
+  "concepts": [
+   "BPMN's 5 core symbol types: events, activities, gateways, flows, pools/swimlanes",
+   "Swimlanes: showing handoffs between roles",
+   "Process flowchart vs BPMN diagram",
+   "Validating a process map with stakeholders"
+  ],
+  "do": "Redraw your As-Is/To-Be maps from M13 using proper BPMN notation with swimlanes for each role (e.g. student, canteen staff, admin) so handoffs between lanes are visually obvious.",
+  "check": [
+   "What are the 5 core BPMN symbol types?",
+   "Why do swimlanes specifically help you spot a handoff problem that a plain flowchart would hide?",
+   "How would you validate a process map with a stakeholder who isn't familiar with BPMN notation?"
+  ],
+  "resources": [
+   {
+    "title": "Business Process Mapping Tutorial",
+    "url": "https://www.visual-paradigm.com/tutorials/business-process-mapping-tutorial/",
+    "type": "blog",
+    "source": "Visual Paradigm",
+    "level": "start",
+    "note": "Step-by-step coverage of all 5 core BPMN symbol types.",
+    "pick": true
+   },
+   {
+    "title": "BPMN Tutorial",
+    "url": "https://www.moxo.com/blog/bpmn-tutorial",
+    "type": "blog",
+    "source": "Moxo",
+    "level": "start",
+    "note": "A second explanation of the same symbol set — useful if the Visual Paradigm one doesn't fully click.",
+    "pick": false
+   },
+   {
+    "title": "3 Diagrams to Add to Your Business Requirements Document",
+    "url": "https://www.bridging-the-gap.com/business-requirements-document-diagram/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "core",
+    "note": "Connects this module back to M09 — which diagrams actually belong inside a BRD, and why.",
+    "pick": false
+   }
+  ]
+ }
+}

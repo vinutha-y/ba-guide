@@ -1,0 +1,200 @@
+{
+ "M06": {
+  "why": "The Need domain (10% of the exam) is about using elicitation and documenting requirements clearly enough that they survive contact with real stakeholders — and before you can document anything, you need to know what kind of requirement you're even looking at: functional, non-functional, business, stakeholder, solution or transition.",
+  "concepts": [
+   "Functional vs non-functional requirements",
+   "Business, stakeholder, solution and transition requirements",
+   "Documenting requirements clearly (Need 5.2)",
+   "Comparing stakeholder needs to outcomes (Need 5.3)",
+   "Supporting prioritisation by value and urgency (Need 5.4)"
+  ],
+  "do": "Write five functional and five non-functional requirements for one feature of your portfolio project (e.g. 'place an order'). For each non-functional requirement, state the measurable threshold (e.g. 'page loads within 2 seconds') — a non-functional requirement without a number isn't testable.",
+  "check": [
+   "Give one functional and one non-functional requirement for the same feature, and explain why both are needed.",
+   "What does activity 5.3 mean by 'comparing stakeholder needs with outcomes to check alignment'?",
+   "Which requirement type would 'the system must allow data migration from the legacy platform' be?"
+  ],
+  "resources": [
+   {
+    "title": "5 Types of Requirements Documents Business Analysts Create",
+    "url": "https://www.bridging-the-gap.com/requirements-documentation/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "Maps requirement types onto the documents that carry them — read this before M09's BRD/FRD/SRS module so the vocabulary is already familiar.",
+    "pick": true
+   },
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "Reused — this time read the Need domain's four activity statements (5.1-5.4) specifically.",
+    "pick": false
+   },
+   {
+    "title": "How to crack the new ECBA Exam?",
+    "url": "https://www.youtube.com/watch?v=7ifWaArTVlM",
+    "type": "video",
+    "source": "unconfirmed channel — verify before trusting the name",
+    "length": "1:05:37",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED for content] Reused from M03 — covers the Need domain as part of its full nine-domain walkthrough.",
+    "pick": false
+   }
+  ]
+ },
+ "M07": {
+  "why": "Once you have requirements, someone has to decide what gets built first — the Need domain explicitly tests 'supporting stakeholders in prioritising needs, considering value and urgency' (5.4), and MoSCoW/Kano/SMART are the three frameworks that show up both on the exam and in almost every BA interview question bank.",
+  "concepts": [
+   "MoSCoW: Must / Should / Could / Won't",
+   "Kano model: basic, performance, excitement needs",
+   "SMART requirements: Specific, Measurable, Achievable, Relevant, Time-bound",
+   "Prioritising by value vs urgency"
+  ],
+  "do": "Take the 10-15 requirements you'll eventually write for your main portfolio project (or a first draft of 8-10 now) and sort them into MoSCoW buckets, then pick the three 'Must' items and rewrite each as a SMART statement.",
+  "check": [
+   "What's the difference between a 'Should have' and a 'Could have' in MoSCoW, and who decides which bucket a requirement goes in?",
+   "What is a 'basic need' in the Kano model, and why does satisfying it not make customers happy, while failing to satisfy it makes them unhappy?",
+   "Rewrite this requirement to be SMART: 'The system should be fast.'"
+  ],
+  "resources": [
+   {
+    "title": "Top 10 BA Estimation Techniques in 2026",
+    "url": "https://www.adaptiveus.com/blog/estimation-techniques/",
+    "type": "blog",
+    "source": "Adaptive US",
+    "level": "core",
+    "note": "General technique article, not a blueprint-structure claim — safe to use despite the caution flagged elsewhere about this vendor's blueprint-specific posts (see M03).",
+    "pick": false
+   },
+   {
+    "title": "Business Analyst Estimation Techniques",
+    "url": "https://www.adaptiveus.com/blog/estimation/",
+    "type": "blog",
+    "source": "Adaptive US",
+    "level": "core",
+    "note": "Companion piece to the article above; prioritisation and estimation are closely linked skills.",
+    "pick": false
+   },
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "Reused — activity 5.4 is the exact exam-tested version of this topic.",
+    "pick": true
+   }
+  ]
+ },
+ "M08": {
+  "why": "Requirements don't stay still — stakeholders change their minds, new information surfaces, and the Change domain (10%) tests exactly this: tracking progress, assessing the impact of changes, and helping teams adapt under direction. Validating a requirement before it's built is cheaper than fixing it after.",
+  "concepts": [
+   "Requirements validation vs verification",
+   "Change impact assessment",
+   "Requirements traceability as a change-control tool",
+   "Approving requirements and sign-off",
+   "Handling conflicting stakeholder requirements"
+  ],
+  "do": "Simulate a mid-project change: take one requirement from your portfolio project and write a one-paragraph 'change request' as if a stakeholder just asked for something different. Then write how you'd assess its impact (what else does it touch?) before deciding whether to accept, defer or reject it.",
+  "check": [
+   "What's the difference between validating a requirement and verifying it?",
+   "A stakeholder keeps changing requirements mid-sprint — what's your first move, and what's the wrong first move?",
+   "Why does a requirements traceability matrix make change assessment faster?"
+  ],
+  "resources": [
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "Reused — this time read the Change domain's four activity statements (4.1-4.4).",
+    "pick": true
+   },
+   {
+    "title": "53 Tips For Discovering All the Requirements",
+    "url": "https://www.bridging-the-gap.com/53-tips-discover-all-the-requirements/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "core",
+    "note": "Reused from M05 — several of the tips specifically address validating requirements with stakeholders before sign-off, not just eliciting them.",
+    "pick": false
+   }
+  ]
+ },
+ "M09": {
+  "why": "These three documents are the backbone of a BA's written output and the single most interview-tested documentation topic in the question bank. A BRD captures the business 'why,' an FRD translates that into system 'how,' and an SRS is the fuller technical specification — getting the hierarchy straight is worth more than memorising any one template.",
+  "concepts": [
+   "BRD: business objectives, scope, stakeholders, assumptions, constraints",
+   "FRD: system behaviours traceable back to BRD items",
+   "SRS vs BRD vs FRD",
+   "Document sign-off",
+   "Writing for a business audience vs a technical audience"
+  ],
+  "do": "Write a one-page BRD for your main portfolio project: problem statement, business objectives, scope (in/out), stakeholders, assumptions, constraints, and 5 top-level business requirements. Then pick 3 of those and write their corresponding FRD items underneath.",
+  "check": [
+   "What's the practical test for whether a sentence belongs in a BRD or an FRD?",
+   "Why is an FRD traceable back to the BRD, and what breaks if it isn't?",
+   "What's the difference between an SRS and an FRD — are they ever the same document?"
+  ],
+  "resources": [
+   {
+    "title": "How to Build a Business Requirements Document (BRD) from Scratch | Complete Tutorial",
+    "url": "https://www.youtube.com/watch?v=Yzmdc-Lrvh8",
+    "type": "video",
+    "source": "Techcanvass",
+    "level": "start",
+    "note": "Full build-from-scratch walkthrough — the most complete free BRD tutorial found in this research. Start here.",
+    "pick": true
+   },
+   {
+    "title": "SRS vs BRD | Business Requirements Vs Systems Requirements Document",
+    "url": "https://www.youtube.com/watch?v=DzHo-32WWco",
+    "type": "video",
+    "source": "Techcanvass",
+    "level": "start",
+    "note": "Clarifies a confusion almost every beginner has — watch right after the BRD video.",
+    "pick": false
+   },
+   {
+    "title": "Business Requirement Document (BRD) Tutorial and EXAMPLE",
+    "url": "https://www.youtube.com/watch?v=em-DP6XlSMI",
+    "type": "video",
+    "source": "The Business Analysis Doctor – IIBA Certification",
+    "level": "core",
+    "note": "A second, independently-verified BRD walkthrough with a worked example, framed for ECBA/certification prep.",
+    "pick": false
+   },
+   {
+    "title": "Business Analyst Documents Breakdown: Requirements, Use Cases, and More",
+    "url": "https://www.youtube.com/watch?v=cn2--7EcxiA",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "start",
+    "note": "One-stop map of which document is which — good pre-reading before diving into each one individually.",
+    "pick": false
+   },
+   {
+    "title": "What is the difference between a BRD and an FSD?",
+    "url": "https://www.modernanalyst.com/Careers/InterviewQuestions/tabid/128/ID/302/What-is-the-difference-between-a-Business-Requirement-Document-BRD-and-a-Functional-Specification-Document-FSD.aspx",
+    "type": "blog",
+    "source": "Modern Analyst",
+    "level": "core",
+    "note": "A real interview-question answer, useful to compare your own phrasing against.",
+    "pick": false
+   },
+   {
+    "title": "Business Requirements Document Template",
+    "url": "https://businessanalyststoolkit.com/business-requirements-document-template-free-download/",
+    "type": "tool",
+    "source": "Business Analysts Toolkit",
+    "level": "core",
+    "note": "Free Word template with document control, scope and stakeholder-register sections already structured — use this as the skeleton for the 'do' exercise above.",
+    "pick": false
+   }
+  ]
+ }
+}

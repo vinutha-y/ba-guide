@@ -1,0 +1,283 @@
+{
+ "M01": {
+  "why": "A BA exists to turn a vague business pain into a solution someone can actually build and someone else can actually sign off on. Before touching any BABOK term or any tool, you need a working mental picture of the job: who you talk to, what you produce, and where you sit between 'the business wants X' and 'engineering ships Y'.",
+  "concepts": [
+   "Business analyst vs product owner vs project manager",
+   "Where a BA sits in the SDLC",
+   "Requirements vs designs vs solutions",
+   "Stakeholder vs sponsor",
+   "A BA's typical week: meetings, documents, validation",
+   "Scope creep and how it starts"
+  ],
+  "do": "Write a half-page 'day in my future job' narrative: pick one of your portfolio project ideas (e.g. the canteen ordering system) and describe, hour by hour, what a BA would actually be doing on it in week 1 — who they'd talk to, what document they'd start, what question they'd ask first.",
+  "check": [
+   "Can you explain in one sentence how a BA differs from a project manager and from a product owner?",
+   "What's the difference between a stakeholder and a sponsor?",
+   "What is scope creep, and whose job is it to prevent it?"
+  ],
+  "resources": [
+   {
+    "title": "What Does A Business Analyst Do? SIMPLIFIED!",
+    "url": "https://www.youtube.com/watch?v=50MooA33nlk",
+    "type": "video",
+    "source": "The BA Tutor",
+    "length": "~8 min",
+    "level": "start",
+    "note": "Clear, confident role-clarity explainer for someone who has never done BA work — good first watch before anything else in this guide.",
+    "pick": true
+   },
+   {
+    "title": "A Day in the Life of a Business Analyst - Agile Sprint Planning",
+    "url": "https://www.youtube.com/watch?v=ObCOPm-7SmY",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "start",
+    "note": "Shows the role inside a real agile day rather than a dictionary definition — watch this right after the BA Tutor video to see the job in motion.",
+    "pick": false
+   },
+   {
+    "title": "3 SIMPLE Steps On How To Become A Business Analyst In 2025!",
+    "url": "https://www.youtube.com/watch?v=6sbN97gpaj4",
+    "type": "video",
+    "source": "The BA Tutor",
+    "level": "start",
+    "note": "Short career-entry framing; useful context but not a technique tutorial.",
+    "pick": false
+   },
+   {
+    "title": "Business Analysis Resources (hub)",
+    "url": "https://www.bridging-the-gap.com/business-analysis-resources/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "core",
+    "note": "Laura Brandenburg's own index of templates and articles — bookmark this page, you'll come back to it across multiple modules.",
+    "pick": false
+   }
+  ]
+ },
+ "M02": {
+  "why": "The current ECBA blueprint (effective 21 July 2025) is no longer organised around the six BABOK knowledge areas — it is organised around BACCM (Business Analysis Core Concept Model): Change, Need, Solution, Stakeholder, Value, Context. Domain 1, 'Understanding Business Analysis', is 20% of the exam on its own, and activity 1.2 names BACCM explicitly. Get this skeleton solid before anything else — six of the nine domains map directly onto it.",
+  "concepts": [
+   "Change",
+   "Need",
+   "Solution",
+   "Stakeholder",
+   "Value",
+   "Context",
+   "Why BACCM replaced the six knowledge areas as the exam's organising structure"
+  ],
+  "do": "Draw BACCM as a hexagon by hand, with the six concepts and one arrow connecting each pair, and for each arrow write one sentence describing the relationship (e.g. Need -> Solution: 'a solution exists to address a need'). This is the single diagram the whole blueprint hangs off.",
+  "check": [
+   "Name all six BACCM concepts without looking.",
+   "Why does IIBA say BACCM supports 'structured thinking' rather than just being a vocabulary list?",
+   "Which domain is BACCM tested under, and what % of the exam is it worth combined with the other foundational domains?"
+  ],
+  "resources": [
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "The primary source — read pp.2-3 for the nine domains and all 36 activity statements, including 1.2 which names the six BACCM concepts directly. Free, no login required.",
+    "pick": true
+   },
+   {
+    "title": "Changes To ECBA Exam Pattern From July 2025",
+    "url": "https://www.youtube.com/watch?v=QODVGN6bZhQ",
+    "type": "video",
+    "source": "Techcanvass",
+    "length": "3:25",
+    "level": "start",
+    "note": "[TRANSCRIPT-VERIFIED] Short and accurate: confirms the exam moved to 75 minutes, added The Business Analysis Standard as reference material, and shifted focus onto BACCM. Best 4-minute orientation to what actually changed.",
+    "pick": true
+   },
+   {
+    "title": "ECBA Certification Guide 2025",
+    "url": "https://www.youtube.com/watch?v=UrDBtn5WYUQ",
+    "type": "video",
+    "source": "Adaptive US",
+    "length": "~15-20 min",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED] The clearest short video found that correctly states the blueprint is 'no longer mapped to BABOK knowledge areas, but to the BACCM' and names Domain 1 at 20%. Use this video, not Adaptive US's blog posts on the same topic — see the warning in M03.",
+    "pick": false
+   },
+   {
+    "title": "BABOK Guide V3 Summary and Content Overview",
+    "url": "https://www.youtube.com/watch?v=8-z4peD0zoI",
+    "type": "video",
+    "source": "MindsMapped Consulting",
+    "length": "22:32",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED] Organised by the six old knowledge areas, not by domain — useful as BABOK content but you'll need to mentally re-sort it onto BACCM yourself as you watch.",
+    "pick": false
+   }
+  ]
+ },
+ "M03": {
+  "why": "Domains 1-3 (Understanding Business Analysis 20%, Mindset for Effective Business Analysis 14%, Implementing Business Analysis 6%) are 40% of the exam combined, and they are drawn from The Business Analysis Standard, a shorter companion document that most old study material ignores because it didn't exist before 2025. Flag: Adaptive US's blog posts 'ECBA 2026: How to Prepare' and its companion syllabus-changes post claim Strategy Analysis and Solution Evaluation were reinstated as scored knowledge areas — this is factually wrong against the official blueprint PDF; don't use those two posts even as background reading.",
+  "concepts": [
+   "The Business Analysis Standard vs the BABOK Guide",
+   "Requirements vs designs, and how they evolve through an initiative",
+   "BA roles and how responsibilities vary by context",
+   "Mindset: empowering mindset, shared values, BA principles",
+   "Foundational competencies"
+  ],
+  "do": "Read the Blueprint's 12 activity statements for Domains 1-3 (1.1-1.4, 2.1-2.4, 3.1-3.4) and, for each, write one sentence in your own words plus one scenario question someone could ask you about it in the exam — this builds a self-made question bank calibrated exactly to the current blueprint.",
+  "check": [
+   "What's the practical difference between a requirement and a design, and why does the blueprint call this out explicitly as its own activity statement (3.4)?",
+   "Name the three domains that come from The Business Analysis Standard rather than from BACCM.",
+   "Why do most pre-2025 study videos get this section wrong?"
+  ],
+  "resources": [
+   {
+    "title": "ECBA Exam Blueprint V1.1 (official PDF)",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-exam-blueprint.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "start",
+    "note": "Reuse: this time read the activity statements for domains 1-3 specifically (pp.2-3) — turn each one into your own scenario question.",
+    "pick": true
+   },
+   {
+    "title": "ECBA Reference Map",
+    "url": "https://www.iiba.org/globalassets/certification/ecba/files/ecba-reference-map.pdf",
+    "type": "docs",
+    "source": "IIBA",
+    "level": "core",
+    "note": "Cross-links every activity statement to the exact Standard/BABOK section to read — the single best 'what to actually read' document for closing the Domain 1-3 gap.",
+    "pick": false
+   },
+   {
+    "title": "How to crack the new ECBA Exam?",
+    "url": "https://www.youtube.com/watch?v=7ifWaArTVlM",
+    "type": "video",
+    "source": "unconfirmed channel — verify before trusting the name",
+    "length": "1:05:37",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED for content] Names all nine domains, the three foundational domains plus BACCM's six, and the 75-minute format correctly — the longest and most structurally complete current-blueprint video found, even though the channel's own name could not be confirmed.",
+    "pick": true
+   },
+   {
+    "title": "ECBA Certification Guide 2025",
+    "url": "https://www.youtube.com/watch?v=UrDBtn5WYUQ",
+    "type": "video",
+    "source": "Adaptive US",
+    "level": "core",
+    "note": "[TRANSCRIPT-VERIFIED] Reused from M02 — accurate domain-weighting walkthrough.",
+    "pick": false
+   }
+  ]
+ },
+ "M04": {
+  "why": "Every requirement you ever write lives inside some delivery approach, and the blueprint's Domain 3 (Implementing Business Analysis) explicitly tests that you can compare approaches and choose one based on the situation. You don't need to become a project manager, but you do need to recognise which phase of which process you're standing in, because what a BA produces and when changes completely between Waterfall and Agile.",
+  "concepts": [
+   "SDLC phases",
+   "Waterfall: sequential phases, when it still fits",
+   "Agile: principles, iterative delivery",
+   "Sprint cycle: planning, execution, review, retrospective",
+   "Where BA documentation differs between Waterfall and Agile"
+  ],
+  "do": "Take one of your portfolio project ideas and plan it twice: once as a Waterfall project (list the phases and what document closes each one) and once as an Agile project (list two sprints and what you'd deliver in each). Compare the two plans side by side.",
+  "check": [
+   "What's the main risk Waterfall carries that Agile is designed to reduce?",
+   "Name the four Scrum ceremonies and which one a BA is usually most central to.",
+   "Why does Domain 3 test 'comparing approaches' rather than just defining Waterfall and Agile separately?"
+  ],
+  "resources": [
+   {
+    "title": "A Day in the Life of a Business Analyst - Agile Sprint Planning",
+    "url": "https://www.youtube.com/watch?v=ObCOPm-7SmY",
+    "type": "video",
+    "source": "Karaleise",
+    "level": "start",
+    "note": "Reused from M01 — this time watch it specifically for how sprint planning fits into a BA's week.",
+    "pick": false
+   },
+   {
+    "title": "How Business Analysts Work in Real Projects | End-to-End BA Workflow",
+    "url": "https://www.youtube.com/watch?v=QuibZVR3cks",
+    "type": "video",
+    "source": "Techcanvass",
+    "level": "core",
+    "note": "A recent (2026) upload walking through a full BA workflow end to end — good for seeing how SDLC phases connect in practice rather than as a diagram.",
+    "pick": true
+   },
+   {
+    "title": "What Tools And Techniques Does A Business Analyst Need To Know?",
+    "url": "https://www.youtube.com/watch?v=Jqfw708QV1Y",
+    "type": "video",
+    "source": "The BA Tutor",
+    "level": "start",
+    "note": "Short overview of the toolset a BA uses across SDLC stages — useful orientation before the tools modules (M16-M19).",
+    "pick": false
+   }
+  ]
+ },
+ "M05": {
+  "why": "Elicitation is how a BA actually gets requirements out of people's heads and existing documents — the current blueprint's Need domain (10%) opens with 'use basic elicitation methods and build rapport with stakeholders,' and it's one of the most heavily interview-tested topics on this whole list.",
+  "concepts": [
+   "Interviews",
+   "Workshops / JAD sessions",
+   "Surveys / questionnaires",
+   "Document analysis",
+   "Observation",
+   "Brainstorming",
+   "Prototyping",
+   "Choosing a technique by stakeholder availability and problem definition"
+  ],
+  "do": "Pick your main portfolio project and run a simulated elicitation pass using three different techniques: write five interview questions for one stakeholder role, one short survey for a second role, and a one-paragraph document-analysis summary of an 'existing process note' you invent for the scenario. Compare what each technique surfaced that the others didn't.",
+  "check": [
+   "Which elicitation technique is best suited when stakeholders can't articulate their own process, and why?",
+   "What's the difference between an interview and a workshop/JAD session in terms of who's in the room?",
+   "Why would a BA use document analysis before running interviews, not after?"
+  ],
+  "resources": [
+   {
+    "title": "5 Powerful Requirement Gathering Techniques Every Business Analyst Should Know",
+    "url": "https://www.youtube.com/watch?v=6wJEtVMA3Io",
+    "type": "video",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "Laura Brandenburg is the strongest elicitation-technique teacher found in this research — start here.",
+    "pick": true
+   },
+   {
+    "title": "The Top 5 Elicitation Techniques Used By Business Analysts",
+    "url": "https://www.bridging-the-gap.com/elicitation-techniques-business-analysts/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "start",
+    "note": "Companion article to the video above — read it for the written version you can skim back through before an interview.",
+    "pick": false
+   },
+   {
+    "title": "53 Tips For Discovering All the Requirements",
+    "url": "https://www.bridging-the-gap.com/53-tips-discover-all-the-requirements/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "core",
+    "note": "Long, practical checklist — good to skim once, then return to specific sections while actually eliciting requirements for your portfolio project.",
+    "pick": false
+   },
+   {
+    "title": "3 Steps to Preparing for an Elicitation Session",
+    "url": "https://www.bridging-the-gap.com/preparing-elicitation-session/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "core",
+    "note": "Preparation is the step people skip — this covers what to do before you ever get in the room.",
+    "pick": false
+   },
+   {
+    "title": "What Questions Do I Ask During Requirements Elicitation?",
+    "url": "https://www.bridging-the-gap.com/what-questions-do-i-ask-during-requirements-elicitation/",
+    "type": "blog",
+    "source": "Bridging the Gap",
+    "level": "core",
+    "note": "Concrete question bank you can adapt directly for the 'do' exercise above.",
+    "pick": false
+   }
+  ]
+ }
+}
